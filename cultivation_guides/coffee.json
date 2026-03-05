@@ -1,0 +1,736 @@
+{
+  "meta": {
+    "version": "1.0",
+    "source": "NARC / MoALD / Nepal Coffee Producers Association",
+    "last_updated": "2082-11-20",
+    "last_updated_gregorian": "2026-03-04",
+    "br_reference": "BR-02",
+    "language": "en"
+  },
+
+  "crop": {
+    "name_english": "Coffee",
+    "name_nepali": "कफी",
+    "name_local": "Kafi",
+    "scientific_name": "Coffea arabica L.",
+    "family": "Rubiaceae",
+    "category": "Cash Crop",
+    "type": "Perennial Shrub",
+    "productive_life_years": "25–30 years",
+    "years_to_first_harvest": 3,
+    "description": "Nepal produces specialty shade-grown Arabica coffee, known for its mild, fruity flavour profile. Grown in Mid-Hill districts between 800–1800m, Nepal coffee has strong international premium market appeal.",
+    "growing_zones": {
+      "optimal_altitude_m": { "min": 800, "max": 1800 },
+      "suitable_altitude_m": { "min": 600, "max": 2000 },
+      "agro_ecological_zones": ["Mid-Hills", "Siwalik (upper)"],
+      "temperature_c": { "min": 15, "max": 25, "ideal": "18–22" },
+      "annual_rainfall_mm": { "min": 1500, "max": 2500, "ideal": 1800 },
+      "humidity_pct": { "min": 60, "max": 80 },
+      "frost_tolerance": "None — frost kills coffee; avoid areas with frost days"
+    },
+    "main_districts": [
+      "Gulmi", "Palpa", "Syangja", "Kaski", "Arghakhanchi",
+      "Kavrepalanchok", "Nuwakot", "Lalitpur", "Sindhupalchok",
+      "Dolakha", "Lamjung", "Tanahun", "Baglung", "Parbat",
+      "Makwanpur", "Sindhuli", "Ilam", "Dhankuta"
+    ],
+    "market_potential": "High — specialty export to Japan, South Korea, USA, Europe; domestic premium cafes",
+    "average_yield": {
+      "green_coffee_kg_per_hectare": { "low": 600, "high": 1200, "optimum": 900 },
+      "green_coffee_kg_per_ropani": { "low": 30, "high": 61, "optimum": 46 }
+    }
+  },
+
+  "cultivation_guide": {
+
+    "land_preparation": {
+      "section": "Land Preparation",
+      "steps": [
+        {
+          "step": 1,
+          "title": "Site Selection",
+          "description": "Select a site with good drainage, gentle slope (5–30°), facing east or north to avoid excessive afternoon sun. Avoid waterlogged, frost-prone, or wind-exposed areas.",
+          "timing_bs": "Mangsir–Falgun (at least 3 months before planting)",
+          "timing_gregorian": "November–February"
+        },
+        {
+          "step": 2,
+          "title": "Soil Testing",
+          "description": "Collect soil samples from 0–30cm depth. Submit to District Soil Testing Lab or NARC. Ideal soil pH: 5.5–6.5. Check for N, P, K, organic matter content, and drainage capacity.",
+          "note": "Amend pH with lime (if acidic below 5.5) or sulphur (if alkaline above 6.5)"
+        },
+        {
+          "step": 3,
+          "title": "Land Clearing",
+          "description": "Remove existing vegetation, stumps, and rocks. Retain large trees that will serve as shade trees. On sloped land, terrace the hillside to reduce erosion."
+        },
+        {
+          "step": 4,
+          "title": "Shade Tree Planting",
+          "description": "Plant shade trees 2–3 months before coffee. Recommended shade species: Utis (Alder/Alnus nepalensis), Paulownia (Kanju), Erythrina (Indian Coral), Silver Oak. Shade reduces temperature extremes and improves cup quality.",
+          "spacing": "8m × 8m for permanent shade trees; 4m × 4m for temporary shade",
+          "shade_coverage_pct": "40–60% (not more than 60% or yield drops)"
+        },
+        {
+          "step": 5,
+          "title": "Pit Preparation",
+          "description": "Dig planting pits 2–3 weeks before transplanting to allow soil to weather.",
+          "pit_size_cm": "45 × 45 × 45",
+          "pit_filling": "Mix top soil + 5 kg well-decomposed FYM/compost + 100g DAP per pit",
+          "timing_bs": "Falgun–Chaitra (February–March) for Baisakh planting"
+        }
+      ]
+    },
+
+    "seed_selection": {
+      "section": "Variety Selection",
+      "recommended_varieties": [
+        {
+          "variety": "Catuai (Red & Yellow)",
+          "type": "Arabica",
+          "status": "Recommended by NARC",
+          "characteristics": "High-yielding, compact plant, suitable for dense planting; good cup quality",
+          "altitude_suitability_m": "800–1600"
+        },
+        {
+          "variety": "Caturra",
+          "type": "Arabica",
+          "status": "NARC recommended",
+          "characteristics": "Dwarf variety, early bearer (2.5 years), disease-resistant; good for Nepal hills",
+          "altitude_suitability_m": "900–1800"
+        },
+        {
+          "variety": "Typica",
+          "type": "Arabica",
+          "status": "Traditional / Landrace",
+          "characteristics": "Original variety brought to Nepal; excellent cup quality but lower yield",
+          "altitude_suitability_m": "1000–1800"
+        },
+        {
+          "variety": "Bourbon",
+          "type": "Arabica",
+          "status": "Widely grown",
+          "characteristics": "Sweet, complex cup profile; premium price in specialty market",
+          "altitude_suitability_m": "1200–1800"
+        },
+        {
+          "variety": "Geisha (Gesha)",
+          "type": "Arabica",
+          "status": "Premium / Emerging",
+          "characteristics": "Extremely high value; floral, tea-like cup. Suits high altitude. Limited availability.",
+          "altitude_suitability_m": "1400–1900"
+        }
+      ],
+      "seed_source": "Obtain certified seedlings from NARC, District Agriculture Office, or registered nurseries. Avoid unknown sources.",
+      "seedling_treatment": "Inspect for root health. Discard stunted or diseased seedlings. Treat roots with Trichoderma bio-fungicide before transplanting."
+    },
+
+    "nursery_management": {
+      "section": "Nursery Management",
+      "duration_months": "6–8 months from seed sowing to transplanting",
+      "steps": [
+        {
+          "step": 6,
+          "title": "Seed Bed / Nursery Preparation",
+          "description": "Prepare raised nursery beds 1m wide, any length. Mix topsoil + sand + compost (2:1:1). Cover with shade net (50%) or banana leaves.",
+          "timing_bs": "Shrawan–Bhadra (July–September)"
+        },
+        {
+          "step": 7,
+          "title": "Seed Sowing",
+          "description": "Sow freshly harvested parchment coffee seeds (do not use old/dry seeds). Sow flat side down, 2–3cm apart, 1cm deep. Keep nursery moist. Germination in 4–6 weeks.",
+          "seed_rate": "500g seeds produces approximately 500 seedlings"
+        },
+        {
+          "step": 8,
+          "title": "Pricking Out to Poly Bags",
+          "description": "When seedlings show first true leaves ('matchstick stage'), transfer to poly bags (20cm × 30cm) filled with potting mix. Maintain shade and moisture.",
+          "timing_bs": "Ashwin–Mangsir (September–December)"
+        },
+        {
+          "step": 9,
+          "title": "Nursery Care",
+          "description": "Water twice daily in dry weather. Apply diluted NPK (19:19:19) foliar spray every 3 weeks. Remove diseased seedlings immediately. Harden seedlings 2 weeks before transplanting by reducing shade."
+        }
+      ]
+    },
+
+    "planting_calendar": {
+      "section": "Planting Calendar",
+      "optimal_planting_windows": [
+        {
+          "window": "Primary",
+          "timing_bs": "Baisakh–Jestha (Year 1 seedlings)",
+          "timing_gregorian": "April–May",
+          "rationale": "Pre-monsoon moisture helps establishment before wet season; cooler temperatures"
+        },
+        {
+          "window": "Secondary",
+          "timing_bs": "Ashwin–Kartik",
+          "timing_gregorian": "September–October",
+          "rationale": "Post-monsoon; soil retains moisture; plants establish before winter"
+        }
+      ],
+      "avoid": "Magh–Falgun (December–February) — frost risk at altitude; Ashadh–Shrawan (June–July) — waterlogging in monsoon",
+      "by_altitude_band": [
+        {
+          "altitude_m": "800–1200",
+          "planting_month_bs": "Chaitra–Baisakh (March–April)",
+          "notes": "Can also plant Ashwin–Kartik"
+        },
+        {
+          "altitude_m": "1200–1600",
+          "planting_month_bs": "Baisakh–Jestha (April–May)",
+          "notes": "Avoid frost risk in Magh–Falgun"
+        },
+        {
+          "altitude_m": "1600–1800",
+          "planting_month_bs": "Jestha (May)",
+          "notes": "Plant late to avoid late frost; monitor for temperature drops"
+        }
+      ],
+      "spacing": {
+        "standard_m": "2 × 2",
+        "high_density_m": "1.5 × 2",
+        "plants_per_hectare": { "standard": 2500, "high_density": 3333 },
+        "plants_per_ropani": { "standard": 127, "high_density": 170 }
+      },
+      "transplanting_steps": [
+        {
+          "step": 10,
+          "title": "Mark Planting Spots",
+          "description": "Mark spots with stakes as per spacing. Align with contour lines on slopes to reduce erosion."
+        },
+        {
+          "step": 11,
+          "title": "Transplanting",
+          "description": "Transplant in the evening or on a cloudy day to reduce transplant shock. Remove poly bag carefully. Plant so root collar is at soil level, not buried. Press soil firmly around roots. Water immediately."
+        },
+        {
+          "step": 12,
+          "title": "Mulching",
+          "description": "Apply 5–10cm mulch (dry leaves, grass, straw) around the base. Keeps moisture, suppresses weeds, moderates soil temperature.",
+          "radius_cm": 50
+        }
+      ]
+    },
+
+    "irrigation_schedule": {
+      "section": "Irrigation Schedule",
+      "annual_water_requirement_mm": 1500,
+      "note": "Nepal coffee is primarily rainfed. Supplementary irrigation is critical only during dry season (Magh–Chaitra / January–March).",
+      "by_growth_stage": [
+        {
+          "growth_stage": "Establishment (Year 1)",
+          "timing_bs": "Baisakh–Mangsir",
+          "water_need": "High — 2–3 litres per plant, 3 times/week in dry weather",
+          "method": "Watering can, hose, or drip irrigation"
+        },
+        {
+          "growth_stage": "Vegetative Growth (Year 2–3)",
+          "timing_bs": "Post-monsoon dry period",
+          "water_need": "Moderate — 5 litres per plant, 2 times/week",
+          "method": "Drip irrigation preferred; basin irrigation acceptable"
+        },
+        {
+          "growth_stage": "Flowering (Critical)",
+          "timing_bs": "Falgun–Chaitra (February–March)",
+          "water_need": "Critical — consistent moisture triggers uniform flowering. Drought stress causes flower drop.",
+          "recommendation": "Ensure soil moisture before expected flowering. 1–2 stress irrigations before rain triggers flowering."
+        },
+        {
+          "growth_stage": "Cherry Development (Fruiting)",
+          "timing_bs": "Baisakh–Bhadra (April–August)",
+          "water_need": "Moderate-High — 10–15mm/week equivalent. Monsoon usually adequate.",
+          "method": "Rainfed during monsoon; supplement if dry spell > 2 weeks"
+        },
+        {
+          "growth_stage": "Cherry Ripening & Harvest",
+          "timing_bs": "Ashwin–Poush (October–January)",
+          "water_need": "Low-Moderate — reduce water 4 weeks before harvest to concentrate sugars",
+          "note": "Excess water before harvest dilutes cup quality"
+        }
+      ],
+      "drip_irrigation": {
+        "recommended": true,
+        "water_saving_pct": 40,
+        "emitter_rate_lph": 4,
+        "emitters_per_plant": 1,
+        "fertigation_possible": true
+      }
+    },
+
+    "fertilizer_management": {
+      "section": "Fertilizer Management",
+      "units_note": "Doses given per hectare (ha) and per ropani (rp). 1 ha = 19.66 ropani",
+      "soil_ph_target": "5.5–6.5",
+      "lime_application": {
+        "condition": "If soil pH < 5.5",
+        "dose_kg_per_ha": 500,
+        "dose_kg_per_ropani": 25,
+        "timing": "2–3 months before planting or during land preparation"
+      },
+      "schedule": [
+        {
+          "year": "Year 1 (Establishment)",
+          "applications": [
+            {
+              "timing_bs": "Baisakh–Jestha (at planting)",
+              "timing_gregorian": "April–May",
+              "type": "Basal",
+              "fertilizers": [
+                { "name": "Well-decomposed FYM / Compost", "dose_kg_per_ha": 10000, "dose_kg_per_ropani": 509 },
+                { "name": "DAP (Diammonium Phosphate)", "dose_kg_per_ha": 100, "dose_kg_per_ropani": 5 },
+                { "name": "Muriate of Potash (MOP)", "dose_kg_per_ha": 50, "dose_kg_per_ropani": 2.5 }
+              ],
+              "organic_alternative": "Replace DAP with 500kg vermi-compost + 5kg bone meal per hectare"
+            },
+            {
+              "timing_bs": "Shrawan–Bhadra (mid-monsoon)",
+              "timing_gregorian": "July–August",
+              "type": "Top-dress 1",
+              "fertilizers": [
+                { "name": "Urea", "dose_kg_per_ha": 80, "dose_kg_per_ropani": 4 }
+              ],
+              "organic_alternative": "Replace Urea with 200kg Neem cake or 20kg bio-nitrogen (Rhizobium/Azospirillum)"
+            }
+          ]
+        },
+        {
+          "year": "Year 2 (Pre-bearing)",
+          "applications": [
+            {
+              "timing_bs": "Chaitra–Baisakh (before flowering)",
+              "timing_gregorian": "March–April",
+              "type": "Basal",
+              "fertilizers": [
+                { "name": "FYM / Compost", "dose_kg_per_ha": 15000, "dose_kg_per_ropani": 763 },
+                { "name": "DAP", "dose_kg_per_ha": 150, "dose_kg_per_ropani": 7.5 },
+                { "name": "MOP", "dose_kg_per_ha": 75, "dose_kg_per_ropani": 4 }
+              ]
+            },
+            {
+              "timing_bs": "Ashwin (post-monsoon)",
+              "timing_gregorian": "September–October",
+              "type": "Top-dress 2",
+              "fertilizers": [
+                { "name": "Urea", "dose_kg_per_ha": 100, "dose_kg_per_ropani": 5 },
+                { "name": "MOP", "dose_kg_per_ha": 50, "dose_kg_per_ropani": 2.5 }
+              ]
+            }
+          ]
+        },
+        {
+          "year": "Year 3+ (Bearing Plants)",
+          "applications": [
+            {
+              "timing_bs": "Falgun–Chaitra (pre-flowering)",
+              "timing_gregorian": "February–March",
+              "type": "Basal",
+              "fertilizers": [
+                { "name": "FYM / Compost", "dose_kg_per_ha": 20000, "dose_kg_per_ropani": 1018 },
+                { "name": "DAP", "dose_kg_per_ha": 200, "dose_kg_per_ropani": 10 },
+                { "name": "MOP", "dose_kg_per_ha": 150, "dose_kg_per_ropani": 7.5 }
+              ],
+              "organic_alternative": "DAP → 800kg vermi-compost; MOP → 150kg wood ash + 50kg banana peel compost"
+            },
+            {
+              "timing_bs": "Baisakh–Jestha (post-flowering, cherry set)",
+              "timing_gregorian": "April–May",
+              "type": "Top-dress 1",
+              "fertilizers": [
+                { "name": "Urea", "dose_kg_per_ha": 150, "dose_kg_per_ropani": 7.5 }
+              ],
+              "note": "Apply foliar boron spray (0.2% borax) at flowering to improve fruit set"
+            },
+            {
+              "timing_bs": "Shrawan–Bhadra (cherry development)",
+              "timing_gregorian": "July–August",
+              "type": "Top-dress 2",
+              "fertilizers": [
+                { "name": "Urea", "dose_kg_per_ha": 100, "dose_kg_per_ropani": 5 },
+                { "name": "MOP", "dose_kg_per_ha": 100, "dose_kg_per_ropani": 5 }
+              ]
+            },
+            {
+              "timing_bs": "Ashwin (post-harvest recovery)",
+              "timing_gregorian": "September–October",
+              "type": "Post-harvest feed",
+              "fertilizers": [
+                { "name": "Compost / FYM", "dose_kg_per_ha": 10000, "dose_kg_per_ropani": 509 },
+                { "name": "MOP", "dose_kg_per_ha": 75, "dose_kg_per_ropani": 4 }
+              ],
+              "note": "Helps recovery after heavy cropping; sets next year's flowering buds"
+            }
+          ]
+        }
+      ],
+      "micronutrients": [
+        { "nutrient": "Zinc (ZnSO₄)", "dose": "25 kg/ha (1.3 kg/ropani)", "timing": "At basal application", "deficiency_symptom": "Small leaves, interveinal chlorosis" },
+        { "nutrient": "Boron (Borax)", "dose": "0.2% foliar spray", "timing": "At flowering stage", "deficiency_symptom": "Hollow beans, low fruit set" },
+        { "nutrient": "Iron (FeSO₄)", "dose": "0.5% foliar spray", "timing": "If yellowing observed", "deficiency_symptom": "Young leaf yellowing (interveinal)" }
+      ]
+    },
+
+    "pruning_management": {
+      "section": "Pruning & Training",
+      "steps": [
+        {
+          "step": 13,
+          "title": "Single Stem Training (Year 1)",
+          "description": "Allow only the main stem to grow by removing all suckers from the base. Tip the plant at 1.2–1.5m height to encourage branching."
+        },
+        {
+          "step": 14,
+          "title": "Structural Pruning (Year 2)",
+          "description": "Remove weak or crossing branches. Maintain 2–3 main stems (multi-stem system for Nepal's conditions). Remove branches touching the ground."
+        },
+        {
+          "step": 15,
+          "title": "Annual Maintenance Pruning (Year 3+)",
+          "timing_bs": "Mangsir–Poush (after harvest, November–January)",
+          "description": "Remove dead, diseased, or old unproductive branches. Remove suckers (keep 2–3 productive stems). Thin dense canopy for air circulation. Rejuvenation pruning every 5–7 years (cut back main stems to 30–40cm)."
+        }
+      ]
+    },
+
+    "weed_management": {
+      "section": "Weed Management",
+      "critical_period": "First 2 years of establishment; weeds compete heavily with young plants",
+      "common_weeds": [
+        "Imperata cylindrica (Siru grass / Theure)",
+        "Chromolaena odorata (Banmara)",
+        "Ageratum conyzoides (Gandhe)",
+        "Mikania micrantha (Mikania vine)",
+        "Various broad-leaf weeds"
+      ],
+      "steps": [
+        {
+          "step": 16,
+          "title": "Mulching",
+          "description": "Best weed control strategy. Apply 10cm thick mulch (dried grass, leaves, rice straw) in a 50cm radius around each plant. Renew annually.",
+          "timing_bs": "After each weeding"
+        },
+        {
+          "step": 17,
+          "title": "Manual Weeding",
+          "description": "Hand weed within 30cm radius of plant base. Use hand hoe for inter-row areas. Frequency: 3–4 times per year — Baisakh, Ashadh, Ashwin, Mangsir.",
+          "timing_bs": "Baisakh, Ashadh, Ashwin, Mangsir"
+        },
+        {
+          "step": 18,
+          "title": "Chemical Weed Control (if needed)",
+          "description": "For inter-row weeding only (never spray near coffee plant base). DOA-registered herbicides: Glyphosate (Roundup) — directed spray only; Paraquat — non-selective, extreme caution.",
+          "warning": "Never spray herbicides near coffee stems or roots. Use guard/shield nozzle.",
+          "dose": "Glyphosate 1.5–2 litre/hectare in 300 litres water"
+        }
+      ]
+    },
+
+    "pest_disease_calendar": {
+      "section": "Pest & Disease Calendar",
+      "pests": [
+        {
+          "name": "Coffee Berry Borer",
+          "scientific_name": "Hypothenemus hampei",
+          "local_name": "Kafi Dana Kira",
+          "risk_period_bs": "Ashadh–Ashwin (June–October)",
+          "growth_stage": "Cherry development to ripening",
+          "symptoms": "Small round hole in coffee cherry; internal damage to bean; premature cherry drop",
+          "severity": "High — most damaging coffee pest worldwide",
+          "prevention": [
+            "Maintain field hygiene — remove all fallen cherries",
+            "Timely and complete harvest — do not leave ripe cherries on tree",
+            "Shade management to reduce temperature"
+          ],
+          "control_organic": "Beauveria bassiana (bio-insecticide) — spray on cherries",
+          "control_chemical": "Chlorpyrifos (Dursban) 20EC — 2ml/litre; spray when first holes observed. DOA registered.",
+          "dose": "1 litre product in 500 litres water per hectare"
+        },
+        {
+          "name": "White Stem Borer",
+          "scientific_name": "Xylotrechus quadripes",
+          "local_name": "Safed Khade Kira",
+          "risk_period_bs": "Baisakh–Ashwin (April–October)",
+          "growth_stage": "All growth stages; mainly attacks 2–5 year old plants",
+          "symptoms": "White powder (frass) at stem base; wilting of branches; ring-barking under bark",
+          "severity": "High — can kill entire plant",
+          "prevention": [
+            "Remove and burn affected stems immediately",
+            "Paint main stem with 10% Chlorpyrifos solution",
+            "Regular field inspection every 2 weeks in peak season"
+          ],
+          "control_organic": "Apply neem oil spray on stem (5% concentration)",
+          "control_chemical": "Chlorpyrifos spray on stem; inject Dichlorvos (DDVP) into borer holes"
+        },
+        {
+          "name": "Coffee Leaf Miner",
+          "scientific_name": "Leucoptera caffeina",
+          "risk_period_bs": "Baisakh–Ashadh (April–June)",
+          "symptoms": "Brown blotch mines on leaves; defoliation in severe cases",
+          "severity": "Moderate",
+          "control_chemical": "Imidacloprid (Confidor) foliar spray 0.5ml/litre"
+        },
+        {
+          "name": "Mealybug",
+          "scientific_name": "Planococcus citri",
+          "risk_period_bs": "Falgun–Jestha (February–May, dry season)",
+          "symptoms": "White cottony mass at leaf axils and stem joints; sooty mould follows",
+          "severity": "Moderate",
+          "control_organic": "Neem oil 5ml/litre + soap spray",
+          "control_chemical": "Dimethoate (Rogor) 30EC — 1.5ml/litre"
+        }
+      ],
+      "diseases": [
+        {
+          "name": "Coffee Leaf Rust",
+          "scientific_name": "Hemileia vastatrix",
+          "local_name": "Pate Khuile (पाते खुइले)",
+          "risk_period_bs": "Shrawan–Mangsir (July–December, monsoon and post-monsoon)",
+          "symptoms": "Orange-yellow powdery spots on undersides of leaves; defoliation; yield loss",
+          "severity": "Very High — number one coffee disease in Nepal",
+          "prevention": [
+            "Choose resistant varieties (Caturra, Catuai show moderate resistance)",
+            "Maintain adequate shade (40–60%)",
+            "Avoid excess nitrogen fertilizer (promotes disease)",
+            "Ensure good air circulation through pruning"
+          ],
+          "control_organic": "Bordeaux mixture (1%) — spray monthly during risk period; Copper oxychloride 0.3%",
+          "control_chemical": "Propiconazole (Tilt 25EC) — 1ml/litre; or Hexaconazole — 2ml/litre. Start spraying at first symptom.",
+          "spray_schedule": "3 sprays at 21-day intervals beginning Ashadh (June)"
+        },
+        {
+          "name": "Coffee Wilt / Root Rot",
+          "scientific_name": "Fusarium xylarioides / Phytophthora spp.",
+          "risk_period_bs": "Shrawan–Bhadra (July–September, peak monsoon)",
+          "symptoms": "Sudden wilting of branches/whole plant; brown discolouration of stem tissue at crown; roots rot",
+          "severity": "High — fatal in young plants",
+          "prevention": [
+            "Ensure excellent drainage — never plant in waterlogged soil",
+            "Avoid deep planting (root crown must be above soil)",
+            "Apply Trichoderma harzianum to root zone (bio-fungicide)"
+          ],
+          "control_chemical": "Metalaxyl (Ridomil) drench at base — 2g/litre; Carbendazim 2g/litre",
+          "note": "Affected plants must be removed and burned. Do not replant in same spot for 2 years."
+        },
+        {
+          "name": "Sooty Mould",
+          "scientific_name": "Capnodium spp.",
+          "risk_period_bs": "Follows mealybug / scale insect attack",
+          "symptoms": "Black sooty coating on leaves — reduces photosynthesis",
+          "severity": "Moderate",
+          "control": "Control the insect pest first; wash leaves with soap-water spray"
+        },
+        {
+          "name": "Coffee Berry Disease",
+          "scientific_name": "Colletotrichum kahawae",
+          "risk_period_bs": "Ashadh–Ashwin (June–October)",
+          "symptoms": "Dark brown to black lesions on green cherries; mummified cherries",
+          "severity": "Moderate-High",
+          "control_chemical": "Copper oxychloride 3g/litre; start at green cherry stage"
+        }
+      ]
+    },
+
+    "harvesting_guide": {
+      "section": "Harvesting Guide",
+      "first_harvest_year": "Year 3 (light crop); Full production from Year 4–5",
+      "harvest_season": {
+        "timing_bs": "Ashwin–Poush (October–January)",
+        "timing_gregorian": "October–January",
+        "peak_bs": "Kartik–Mangsir (October–December)"
+      },
+      "steps": [
+        {
+          "step": 19,
+          "title": "Identify Harvest Maturity",
+          "description": "Harvest only fully ripe (red or yellow, depending on variety) cherries. Green or partially ripe cherries produce harsh, under-developed flavours. Over-ripe (purple/black) cherries ferment on tree — also avoid.",
+          "maturity_indicators": [
+            "Cherry turns bright red (or yellow for Yellow Bourbon/Yellow Catuai)",
+            "Cherry is firm but gives slightly under pressure",
+            "Detaches easily with a light pull"
+          ]
+        },
+        {
+          "step": 20,
+          "title": "Selective Hand Picking",
+          "description": "Pick only ripe cherries by hand, one at a time. Carry harvesting basket or cloth around neck. Multiple picking rounds per tree needed (usually 3–5 rounds over the season at 2–3 week intervals) since not all cherries ripen simultaneously.",
+          "note": "Selective picking is what gives Nepal specialty coffee its premium quality. Never strip or use machines."
+        },
+        {
+          "step": 21,
+          "title": "Sorting at Collection Point",
+          "description": "Immediately after picking, sort out damaged, black, unripe cherries. Float in water — discard floaters (defective). Use only sinkers (dense, well-developed beans) for processing."
+        }
+      ],
+      "yield_expectations": {
+        "fresh_cherry_to_green_coffee_ratio": "5–6 kg fresh cherry = 1 kg green coffee (parchment method)",
+        "average_kg_cherry_per_plant_mature": "1.5–3 kg per plant",
+        "average_kg_green_per_hectare_mature": { "low": 600, "high": 1200 }
+      }
+    },
+
+    "post_harvest_handling": {
+      "section": "Post-Harvest Handling & Processing",
+      "processing_methods": [
+        {
+          "method": "Wet Processing (Washed)",
+          "local_name": "Dhuleko Kafi",
+          "popularity": "Most common in Nepal; produces clean, bright cup profile",
+          "steps": [
+            {
+              "step": 22,
+              "title": "Pulping",
+              "description": "Remove outer cherry skin using hand pulper or motorised pulper within 12 hours of picking. Pulp same day to prevent fermentation."
+            },
+            {
+              "step": 23,
+              "title": "Fermentation",
+              "description": "Place pulped beans in clean fermentation tank with water. Ferment for 24–48 hours (temperature-dependent; cooler altitudes take longer). Fermentation is complete when the mucilage feels rough and 'gritty' when rubbed.",
+              "duration_hours": { "low_altitude": 24, "high_altitude": 48 }
+            },
+            {
+              "step": 24,
+              "title": "Washing",
+              "description": "Thoroughly wash beans in clean water (2–3 washes) until all mucilage is removed. Use channels with fresh water."
+            },
+            {
+              "step": 25,
+              "title": "Drying",
+              "description": "Spread washed beans on raised drying tables (not ground) in thin layers (2–3cm). Turn every 2 hours. Dry until moisture content reaches 11–12% (takes 7–14 days). Use moisture meter to check.",
+              "target_moisture_pct": "11–12",
+              "note": "Do not dry in direct strong sunlight — causes cracking. Partial shade preferred. Cover at night and during rain."
+            }
+          ]
+        },
+        {
+          "method": "Natural / Dry Processing",
+          "local_name": "Sukha Prakriya",
+          "popularity": "Growing interest for specialty/natural profile; fruit-forward, sweet cup",
+          "steps": [
+            {
+              "step": 26,
+              "title": "Float and Sort",
+              "description": "Float-sort cherries. Spread whole ripe cherries on raised drying tables."
+            },
+            {
+              "step": 27,
+              "title": "Drying",
+              "description": "Dry whole cherry (with skin intact) for 3–5 weeks until moisture reaches 11–12%. Turn every 2 hours. Cover during rain.",
+              "target_moisture_pct": "11–12"
+            },
+            {
+              "step": 28,
+              "title": "Hulling",
+              "description": "Once fully dried, hull the dried cherry skin and parchment at a processing station to extract the green bean."
+            }
+          ]
+        }
+      ],
+      "milling": {
+        "step": 29,
+        "title": "Hulling & Grading",
+        "description": "Take dried parchment coffee to the nearest wet mill or dry mill for hulling, grading, and sorting. Nepal Coffee Producers Association (NCPA) and cooperatives provide milling services.",
+        "defect_sorting": "Hand-sort to remove black, broken, insect-damaged beans before export/sale"
+      }
+    },
+
+    "storage_recommendations": {
+      "section": "Storage Recommendations",
+      "steps": [
+        {
+          "step": 30,
+          "title": "Parchment Storage (Short Term)",
+          "description": "Store as parchment (before hulling) if not selling immediately. Parchment protects the green bean.",
+          "container": "Jute sacks or grain sacks in well-ventilated room",
+          "temperature_c": "15–25",
+          "humidity_pct": "< 60",
+          "max_duration_months": 6
+        },
+        {
+          "step": 31,
+          "title": "Green Bean Storage (Post-Hulling)",
+          "description": "Store hulled green beans in grain-pro bags (hermetic) or GrainPro SuperGrainBag inside jute sacks to preserve freshness.",
+          "container": "Hermetic bags (GrainPro) inside jute sacks",
+          "temperature_c": "15–20",
+          "humidity_pct": "55–60",
+          "target_moisture_pct": "11–12",
+          "max_duration_months": 12,
+          "note": "Avoid storing near strong odours (onion, fertilizer, diesel). Elevate off floor on wooden pallets. Away from direct light."
+        },
+        {
+          "step": 32,
+          "title": "Quality Check Before Sale",
+          "description": "Before selling, do a 'cup test' (cupping) to verify flavour quality. Measure moisture content. Visually inspect for mould, off-odours, or insect damage."
+        }
+      ]
+    },
+
+    "economics": {
+      "section": "Financial Overview (Per Hectare)",
+      "currency": "NPR",
+      "establishment_cost_year1_to_3_nrs": {
+        "land_preparation": 25000,
+        "seedlings_2500_plants": 62500,
+        "fertilizer_and_chemicals": 30000,
+        "shade_trees": 15000,
+        "labour": 80000,
+        "tools_and_equipment": 20000,
+        "total_approx": 232500
+      },
+      "annual_production_cost_bearing_nrs_per_ha": {
+        "fertilizer": 40000,
+        "pesticides_fungicides": 15000,
+        "labour_harvesting_processing": 70000,
+        "milling_processing": 20000,
+        "total_approx": 145000
+      },
+      "revenue": {
+        "green_coffee_kg_per_ha": 900,
+        "farm_gate_price_per_kg_nrs": { "conventional": 650, "specialty_certified": 1000 },
+        "gross_revenue_nrs_per_ha": { "conventional": 585000, "specialty": 900000 }
+      },
+      "certifications_to_pursue": [
+        "Organic certification (NASAA, IMO) — adds 30–50% premium",
+        "Rainforest Alliance certification",
+        "Fair Trade certification — guaranteed minimum price"
+      ]
+    },
+
+    "market_linkages": {
+      "section": "Market & Buyer Information",
+      "local_buyers": [
+        "Nepal Coffee Producers Association (NCPA), Kathmandu",
+        "Himali Coffee Company",
+        "District cooperatives and farmer groups"
+      ],
+      "export_markets": ["Japan", "South Korea", "Germany", "USA", "Australia"],
+      "support_organisations": [
+        "Trade and Export Promotion Centre (TEPC), Nepal",
+        "Agri-Enterprise Centre (AEC), FNCCI",
+        "District Agriculture Knowledge Centre (DAKC)"
+      ],
+      "government_subsidy": "Check MoALD subsidy programs annually — coffee seedling and processing equipment subsidies available in some provinces"
+    }
+
+  },
+
+  "cultivation_timeline_summary": {
+    "title": "Coffee Cultivation Roadmap at a Glance",
+    "timeline": [
+      { "period": "Mangsir–Poush (Nov–Jan, Year 0)", "activity": "Site selection, soil testing, land clearing, shade tree planting" },
+      { "period": "Falgun–Chaitra (Feb–Mar, Year 0)", "activity": "Pit preparation, pit filling with compost + DAP" },
+      { "period": "Shrawan–Bhadra (Jul–Sep, Year 0)", "activity": "Start nursery — sow seeds in nursery beds" },
+      { "period": "Ashwin–Mangsir (Sep–Dec, Year 0)", "activity": "Prick out seedlings to poly bags; nursery care" },
+      { "period": "Baisakh–Jestha (Apr–May, Year 1)", "activity": "Transplant seedlings to field; mulch; first irrigation" },
+      { "period": "Shrawan–Bhadra (Jul–Aug, Year 1)", "activity": "Top-dress Urea; weed; monitor for pests" },
+      { "period": "Mangsir–Poush (Nov–Jan, Year 1)", "activity": "Prune suckers; structural training; apply compost" },
+      { "period": "Baisakh–Ashwin (Year 2)", "activity": "Continue fertilizer schedule; pruning; weed control; pest monitoring" },
+      { "period": "Falgun–Chaitra (Feb–Mar, Year 3)", "activity": "Apply pre-flowering fertilizer; spray for leaf rust prevention" },
+      { "period": "Baisakh–Ashadh (Apr–Jun, Year 3)", "activity": "Flowering — ensure moisture; foliar boron spray; monitor berry borer" },
+      { "period": "Ashwin–Poush (Oct–Jan, Year 3)", "activity": "First selective harvest; wet processing; drying; parchment storage" },
+      { "period": "Mangsir (Nov–Dec, Year 3)", "activity": "Post-harvest pruning; apply recovery fertilizer" },
+      { "period": "Year 4–25 (Bearing years)", "activity": "Repeat annual cycle: prune → fertilize → irrigate → monitor → harvest → process → sell" }
+    ]
+  }
+}

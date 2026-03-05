@@ -1,0 +1,746 @@
+id,name,district,province
+1,Aamchok Rural Municipality,Bhojpur,Koshi
+2,Arun Rural Municipality,Bhojpur,Koshi
+3,Bhojpur Municipality,Bhojpur,Koshi
+4,Hatuwagadhi Rural Municipality,Bhojpur,Koshi
+5,Pauwadungma Rural Municipality,Bhojpur,Koshi
+6,Ramprasad Rai Rural Municipality,Bhojpur,Koshi
+7,Salpasilichho Rural Municipality,Bhojpur,Koshi
+8,Shadanand Municipality,Bhojpur,Koshi
+9,Tyamke Maiyunm Rural Municipality,Bhojpur,Koshi
+10,Chaubise Rural Municipality,Dhankuta,Koshi
+11,Chhathar Jorpati Rural Municipality,Dhankuta,Koshi
+12,Dhankuta Municipality,Dhankuta,Koshi
+13,Khalsa Chhintang Sahidbhumi Rural Municipality,Dhankuta,Koshi
+14,Mahalaxmi Municipality,Dhankuta,Koshi
+15,Pakhribas Municipality,Dhankuta,Koshi
+16,Sangurigadhi Rural Municipality,Dhankuta,Koshi
+17,Chulachuli Rural Municipality,Ilam,Koshi
+18,Deumai Municipality,Ilam,Koshi
+19,Ilam Municipality,Ilam,Koshi
+20,Maijogmai Rural Municipality,Ilam,Koshi
+21,Mangsebung Rural Municipality,Ilam,Koshi
+22,Phakphokthum Rural Municipality,Ilam,Koshi
+23,Rong Rural Municipality,Ilam,Koshi
+24,Sandakpur Rural Municipality,Ilam,Koshi
+25,Suryodaya Municipality,Ilam,Koshi
+26,Arjundhara Municipality,Jhapa,Koshi
+27,Barhadashi Rural Municipality,Jhapa,Koshi
+28,Bhadrapur Municipality,Jhapa,Koshi
+29,Birtamod Municipality,Jhapa,Koshi
+30,Buddhashanti Rural Municipality,Jhapa,Koshi
+31,Damak Municipality,Jhapa,Koshi
+32,Gauradaha Municipality,Jhapa,Koshi
+33,Gaurigunj Rural Municipality,Jhapa,Koshi
+34,Haldibari Rural Municipality,Jhapa,Koshi
+35,Jhapa Rural Municipality,Jhapa,Koshi
+36,Kachankawal Rural Municipality,Jhapa,Koshi
+37,Kamal Rural Municipality,Jhapa,Koshi
+38,Kankai Municipality,Jhapa,Koshi
+39,Mechinagar Municipality,Jhapa,Koshi
+40,Shivasatakshi Municipality,Jhapa,Koshi
+41,Aiselukharka Rural Municipality,Khotang,Koshi
+42,Barahpokhari Rural Municipality,Khotang,Koshi
+43,Diprung Rural Municipality,Khotang,Koshi
+44,Halesi Tuwachung Municipality,Khotang,Koshi
+45,Jantedhunga Rural Municipality,Khotang,Koshi
+46,Kepilasgadhi Rural Municipality,Khotang,Koshi
+47,Khotehang Rural Municipality,Khotang,Koshi
+48,Lamidanda Rural Municipality,Khotang,Koshi
+49,Rupakot Majhuwagadhi Municipality,Khotang,Koshi
+50,Sakela Rural Municipality,Khotang,Koshi
+51,Belbari Municipality,Morang,Koshi
+52,Biratnagar Metropolitan City,Morang,Koshi
+53,Budhiganga Rural Municipality,Morang,Koshi
+54,Dhanpalthan Rural Municipality,Morang,Koshi
+55,Gramthan Rural Municipality,Morang,Koshi
+56,Jahada Rural Municipality,Morang,Koshi
+57,Kanepokhari Rural Municipality,Morang,Koshi
+58,Katahari Rural Municipality,Morang,Koshi
+59,Kerabari Rural Municipality,Morang,Koshi
+60,Letang Municipality,Morang,Koshi
+61,Miklajung Rural Municipality,Morang,Koshi
+62,Pathari Sanischare Municipality,Morang,Koshi
+63,Rangeli Municipality,Morang,Koshi
+64,Ratuwamai Municipality,Morang,Koshi
+65,Sunawarshi Municipality,Morang,Koshi
+66,Sundar Haraicha Municipality,Morang,Koshi
+67,Urlabari Municipality,Morang,Koshi
+68,Champadevi Rural Municipality,Okhaldhunga,Koshi
+69,Chisankhugadhi Rural Municipality,Okhaldhunga,Koshi
+70,Khijidemba Rural Municipality,Okhaldhunga,Koshi
+71,Likhu Rural Municipality,Okhaldhunga,Koshi
+72,Manebhanjyang Rural Municipality,Okhaldhunga,Koshi
+73,Molung Rural Municipality,Okhaldhunga,Koshi
+74,Siddhicharan Municipality,Okhaldhunga,Koshi
+75,Sunkoshi Rural Municipality,Okhaldhunga,Koshi
+76,Hilihang Rural Municipality,Panchthar,Koshi
+77,Kummayak Rural Municipality,Panchthar,Koshi
+78,Miklajung Rural Municipality,Panchthar,Koshi
+79,Phalelung Rural Municipality,Panchthar,Koshi
+80,Phalgunanda Rural Municipality,Panchthar,Koshi
+81,Phidim Municipality,Panchthar,Koshi
+82,Tumbewa Rural Municipality,Panchthar,Koshi
+83,Yangwarak Rural Municipality,Panchthar,Koshi
+84,Bhotkhola Rural Municipality,Sankhuwasabha,Koshi
+85,Chainpur Municipality,Sankhuwasabha,Koshi
+86,Chichila Rural Municipality,Sankhuwasabha,Koshi
+87,Dharmadevi Municipality,Sankhuwasabha,Koshi
+88,Khandbari Municipality,Sankhuwasabha,Koshi
+89,Madi Municipality,Sankhuwasabha,Koshi
+90,Makalu Rural Municipality,Sankhuwasabha,Koshi
+91,Panchkhapan Municipality,Sankhuwasabha,Koshi
+92,Sabhapokhari Rural Municipality,Sankhuwasabha,Koshi
+93,Silichong Rural Municipality,Sankhuwasabha,Koshi
+94,Dudhakaushika Rural Municipality,Solukhumbu,Koshi
+95,Dudhkoshi Rural Municipality,Solukhumbu,Koshi
+96,Khumbu Pasang Lhamu Rural Municipality,Solukhumbu,Koshi
+97,Likhu Pike Rural Municipality,Solukhumbu,Koshi
+98,Maha Kulung Rural Municipality,Solukhumbu,Koshi
+99,Necha Salyan Rural Municipality,Solukhumbu,Koshi
+100,Solududhkunda Municipality,Solukhumbu,Koshi
+101,Sotang Rural Municipality,Solukhumbu,Koshi
+102,Barahachhetra Municipality,Sunsari,Koshi
+103,Barju Rural Municipality,Sunsari,Koshi
+104,Bhokraha Rural Municipality,Sunsari,Koshi
+105,Dewanganj Rural Municipality,Sunsari,Koshi
+106,Dharan Sub-Metropolitan City,Sunsari,Koshi
+107,Duhabi Municipality,Sunsari,Koshi
+108,Gadhi Rural Municipality,Sunsari,Koshi
+109,Harinagara Rural Municipality,Sunsari,Koshi
+110,Inaruwa Municipality,Sunsari,Koshi
+111,Itahari Sub-Metropolitan City,Sunsari,Koshi
+112,Koshi Rural Municipality,Sunsari,Koshi
+113,Ramdhuni Municipality,Sunsari,Koshi
+114,Aathrai Tribeni Rural Municipality,TapleJung,Koshi
+115,Maiwakhola Rural Municipality,TapleJung,Koshi
+116,Meringden Rural Municipality,TapleJung,Koshi
+117,Mikkwakhola Rural Municipality,TapleJung,Koshi
+118,Pathibhara Yangwarak Rural Municipality,TapleJung,Koshi
+119,Phaktanglung Rural Municipality,TapleJung,Koshi
+120,Phungling Municipality,TapleJung,Koshi
+121,Sidingwa Rural Municipality,TapleJung,Koshi
+122,Sirijangha Rural Municipality,TapleJung,Koshi
+123,Aathrai Rural Municipality,Terhathum,Koshi
+124,Chhathar Rural Municipality,Terhathum,Koshi
+125,Laligurans Municipality,Terhathum,Koshi
+126,Menchhayayem Rural Municipality,Terhathum,Koshi
+127,Myanglung Municipality,Terhathum,Koshi
+128,Phedap Rural Municipality,Terhathum,Koshi
+129,Belaka Municipality,Udayapur,Koshi
+130,Chaudandigadhi Municipality,Udayapur,Koshi
+131,Katari Municipality,Udayapur,Koshi
+132,Rautamai Rural Municipality,Udayapur,Koshi
+133,Sunkoshi,Udayapur,Koshi
+134,Tapli Rural Municipality,Udayapur,Koshi
+135,Triyuga Municipality,Udayapur,Koshi
+136,Udayapurgadhi Rural Municipality,Udayapur,Koshi
+137,Adarsh Kotwal Rural Municipality,Bara,Madhesh
+138,Baragadhi Rural Municipality,Bara,Madhesh
+139,Bishrampur Rural Municipality,Bara,Madhesh
+140,Devtal Rural Municipality,Bara,Madhesh
+141,Jeetpur Simara Sub–Metropolitan City,Bara,Madhesh
+142,Kalaiya Sub–Metropolitan City,Bara,Madhesh
+143,Karaiyamai Rural Municipality,Bara,Madhesh
+144,Kolhabi Municipality,Bara,Madhesh
+145,Mahagadhimai Municipality,Bara,Madhesh
+146,Nijgadh Municipality,Bara,Madhesh
+147,Pacharauta Municipality,Bara,Madhesh
+148,Parwanipur Rural Municipality,Bara,Madhesh
+149,Pheta Rural Municipality,Bara,Madhesh
+150,Prasauni Rural Municipality,Bara,Madhesh
+151,Simraungadh Municipality,Bara,Madhesh
+152,Suwarna Rural Municipality,Bara,Madhesh
+153,Aurahi Rural Municipality,Dhanusha,Madhesh
+154,Bateshwar Rural Municipality,Dhanusha,Madhesh
+155,Bideha Municipality,Dhanusha,Madhesh
+156,Chhireshwarnath Municipality,Dhanusha,Madhesh
+157,Dhanusadham Municipality,Dhanusha,Madhesh
+158,Ganeshman Charanath Municipality,Dhanusha,Madhesh
+159,Hansapur Municipality,Dhanusha,Madhesh
+160,Janaknandani Rural Municipality,Dhanusha,Madhesh
+161,Janakpur Sub Metropolitan City,Dhanusha,Madhesh
+162,Kamala Municipality,Dhanusha,Madhesh
+163,Lakshminya Rural Municipality,Dhanusha,Madhesh
+164,Mithila Bihari Municipality,Dhanusha,Madhesh
+165,Mithila Municipality,Dhanusha,Madhesh
+166,Mukhiyapatti Musharniya Rural Municipality,Dhanusha,Madhesh
+167,Nagarain Municipality,Dhanusha,Madhesh
+168,Sabaila Municipality,Dhanusha,Madhesh
+169,Shahidnagar Municipality,Dhanusha,Madhesh
+170,Aurahi Municipality,Mahottari,Madhesh
+171,Balawa Municipality,Mahottari,Madhesh
+172,Bardibas Municipality,Mahottari,Madhesh
+173,Bhangaha Municipality,Mahottari,Madhesh
+174,Ekdara Rural Municipality,Mahottari,Madhesh
+175,Gaushala Municipality,Mahottari,Madhesh
+176,Jaleshwor Municipality,Mahottari,Madhesh
+177,Loharpatti Municipality,Mahottari,Madhesh
+178,Mahottari Rural Municipality,Mahottari,Madhesh
+179,ManaraShiswa Municipality,Mahottari,Madhesh
+180,Matihani Municipality,Mahottari,Madhesh
+181,Pipara Rural Municipality,Mahottari,Madhesh
+182,Ramgopalpur Municipality,Mahottari,Madhesh
+183,Samsi Rural Municipality,Mahottari,Madhesh
+184,Sonama Rural Municipality,Mahottari,Madhesh
+185,Bahudarmai Municipality,Parsa,Madhesh
+186,Bindabasini Rural Municipality,Parsa,Madhesh
+187,Birgunj Metropolitan City,Parsa,Madhesh
+188,Chhipaharmai Rural Municipality,Parsa,Madhesh
+189,Dhobini Rural Municipality,Parsa,Madhesh
+190,Jagarnathpur Rural Municipality,Parsa,Madhesh
+191,Jirabhawani Rural Municipality,Parsa,Madhesh
+192,Kalikamai Rural Municipality,Parsa,Madhesh
+193,Pakaha Mainpur Rural Municipality,Parsa,Madhesh
+194,Parsagadhi Municipality,Parsa,Madhesh
+195,Paterwa Sugauli Rural Municipality,Parsa,Madhesh
+196,Pokhariya Municipality,Parsa,Madhesh
+197,Sakhuwa Prasauni Rural Municipality,Parsa,Madhesh
+198,Thori Rural Municipality,Parsa,Madhesh
+199,Baudhimai Municipality,Rautahat,Madhesh
+200,Brindaban Municipality,Rautahat,Madhesh
+201,Chandrapur Municipality,Rautahat,Madhesh
+202,Dewahi Gonahi Municipality,Rautahat,Madhesh
+203,Durga Bhagwati Rural Municipality,Rautahat,Madhesh
+204,Gadhimai Municipality,Rautahat,Madhesh
+205,Garuda Municipality,Rautahat,Madhesh
+206,Gaur Municipality,Rautahat,Madhesh
+207,Gujara Municipality,Rautahat,Madhesh
+208,Ishanath Municipality,Rautahat,Madhesh
+209,Katahariya Municipality,Rautahat,Madhesh
+210,Madhav Narayan Municipality,Rautahat,Madhesh
+211,Maulapur Municipality,Rautahat,Madhesh
+212,Paroha Municipality,Rautahat,Madhesh
+213,Phatuwa Bijayapur Municipality,Rautahat,Madhesh
+214,Rajpur Municipality,Rautahat,Madhesh
+215,Agnisaira Krishnasavaran Rural Municipality,Saptari,Madhesh
+216,Balan-Bihul Rural Municipality,Saptari,Madhesh
+217,Bishnupur Rural Municipality,Saptari,Madhesh
+218,Bodebarsain Municipality,Saptari,Madhesh
+219,Chhinnamasta Rural Municipality,Saptari,Madhesh
+220,Dakneshwori Municipality,Saptari,Madhesh
+221,Hanumannagar Kankalini Municipality,Saptari,Madhesh
+222,Kanchanrup Municipality,Saptari,Madhesh
+223,Khadak Municipality,Saptari,Madhesh
+224,Mahadeva Rural Municipality,Saptari,Madhesh
+225,Rajbiraj Municipality,Saptari,Madhesh
+226,Rajgadh Rural Municipality,Saptari,Madhesh
+227,Rupani Rural Municipality,Saptari,Madhesh
+228,Sambhunath Municipality,Saptari,Madhesh
+229,Saptakoshi Municipality,Saptari,Madhesh
+230,Surunga Municipality,Saptari,Madhesh
+231,Tilathi Koiladi Rural Municipality,Saptari,Madhesh
+232,Tirhut Rural Municipality,Saptari,Madhesh
+233,Bagmati Municipality,Sarlahi,Madhesh
+234,Balara Municipality,Sarlahi,Madhesh
+235,Barahathwa Municipality,Sarlahi,Madhesh
+236,Bishnu Rural Municipality,Sarlahi,Madhesh
+237,Brahampuri Rural Municipality,Sarlahi,Madhesh
+238,Chakraghatta Rural Municipality,Sarlahi,Madhesh
+239,Chandranagar Rural Municipality,Sarlahi,Madhesh
+240,Dhankaul Rural Municipality,Sarlahi,Madhesh
+241,Godaita Municipality,Sarlahi,Madhesh
+242,Harion Municipality,Sarlahi,Madhesh
+243,Haripur Municipality,Sarlahi,Madhesh
+244,Haripurwa Municipality,Sarlahi,Madhesh
+245,Ishworpur Municipality,Sarlahi,Madhesh
+246,Kabilasi Municipality,Sarlahi,Madhesh
+247,Lalbandi Municipality,Sarlahi,Madhesh
+248,Malangwa Municipality,Sarlahi,Madhesh
+249,Ramnagar Rural Municipality,Sarlahi,Madhesh
+250,Arnama Rural Municipality,Siraha,Madhesh
+251,Aurahi Rural Municipality,Siraha,Madhesh
+252,Bariyarpatti Rural Municipality,Siraha,Madhesh
+253,Bhagwanpur Rural Municipality,Siraha,Madhesh
+254,Bishnupur Rural Municipality,Siraha,Madhesh
+255,Dhangadhimai Municipality,Siraha,Madhesh
+256,Golbazar Municipality,Siraha,Madhesh
+257,Kalyanpur Municipality,Siraha,Madhesh
+258,Karjanha Municipality,Siraha,Madhesh
+259,Lahan Municipality,Siraha,Madhesh
+260,Lakshmipur Patari Rural Municipality,Siraha,Madhesh
+261,Mirchaiya Municipality,Siraha,Madhesh
+262,Naraha Rural Municipality,Siraha,Madhesh
+263,Navarajpur Rural Municipality,Siraha,Madhesh
+264,Sakhuwanankar Katti Rural Municipality,Siraha,Madhesh
+265,Siraha Municipality,Siraha,Madhesh
+266,Sukhipur Municipality,Siraha,Madhesh
+267,Bhaktapur Municipality,Bhaktapur,Bagmati
+268,Changunarayan Municipality,Bhaktapur,Bagmati
+269,Madhyapur Thimi Municipality,Bhaktapur,Bagmati
+270,Suryabinayak Municipality,Bhaktapur,Bagmati
+271,Bharatpur Metropolitan City,Chitwan,Bagmati
+272,Ichchhakamana Rural Municipality,Chitwan,Bagmati
+273,Kalika Municipality,Chitwan,Bagmati
+274,Khairhani Municipality,Chitwan,Bagmati
+275,Madi Municipality,Chitwan,Bagmati
+276,Rapti Municipality,Chitwan,Bagmati
+277,Ratnanagar Municipality,Chitwan,Bagmati
+278,Benighat Rorang Rural Municipality,Dhading,Bagmati
+279,Dhunibesi Municipality,Dhading,Bagmati
+280,Gajuri Rural Municipality,Dhading,Bagmati
+281,Galchhi Rural Municipality,Dhading,Bagmati
+282,Gangajamuna Rural Municipality,Dhading,Bagmati
+283,Jwalamukhi Rural Municipality,Dhading,Bagmati
+284,Khaniyabas Rural Municipality,Dhading,Bagmati
+285,Netrawati Dabjong Rural Municipality,Dhading,Bagmati
+286,Nilkantha Municipality,Dhading,Bagmati
+287,Ruby Valley Rural Municipality,Dhading,Bagmati
+288,Siddhalek Rural Municipality,Dhading,Bagmati
+289,Thakre Rural Municipality,Dhading,Bagmati
+290,Tripurasundari Rural Municipality,Dhading,Bagmati
+291,Baiteshwor Rural Municipality,Dolakha,Bagmati
+292,Bhimeshwar Municipality,Dolakha,Bagmati
+293,Bigu Rural Municipality,Dolakha,Bagmati
+294,Gaurishankar Rural Municipality,Dolakha,Bagmati
+295,Jiri Municipality,Dolakha,Bagmati
+296,Kalinchok Rural Municipality,Dolakha,Bagmati
+297,Melung Rural Municipality,Dolakha,Bagmati
+298,Sailung Rural Municipality,Dolakha,Bagmati
+299,Tamakoshi Rural Municipality,Dolakha,Bagmati
+300,Budanilkantha Municipality,Kathmandu,Bagmati
+301,Chandragiri Municipality,Kathmandu,Bagmati
+302,Dakshinkali Municipality,Kathmandu,Bagmati
+303,Gokarneshwar Municipality,Kathmandu,Bagmati
+304,Kageshwari Manohara Municipality,Kathmandu,Bagmati
+305,Kathmandu Metropolitan City,Kathmandu,Bagmati
+306,Kirtipur Municipality,Kathmandu,Bagmati
+307,Nagarjun Municipality,Kathmandu,Bagmati
+308,Shankharapur Municipality,Kathmandu,Bagmati
+309,Tarakeshwar Municipality,Kathmandu,Bagmati
+310,Tokha Municipality,Kathmandu,Bagmati
+311,Banepa Municipality,Kavrepalanchowk,Bagmati
+312,Bethanchok Rural Municipality,Kavrepalanchowk,Bagmati
+313,Bhumlu Rural Municipality,Kavrepalanchowk,Bagmati
+314,Chauri Deurali Rural Municipality,Kavrepalanchowk,Bagmati
+315,Dhulikhel Municipality,Kavrepalanchowk,Bagmati
+316,Khani Khola Rural Municipality,Kavrepalanchowk,Bagmati
+317,Mahabharat Rural Municipality,Kavrepalanchowk,Bagmati
+318,Mandandeupur Municipality,Kavrepalanchowk,Bagmati
+319,Namobuddha Municipality,Kavrepalanchowk,Bagmati
+320,Panauti Municipality,Kavrepalanchowk,Bagmati
+321,Panchkhal Municipality,Kavrepalanchowk,Bagmati
+322,Roshi Rural Municipality,Kavrepalanchowk,Bagmati
+323,Temal Rural Municipality,Kavrepalanchowk,Bagmati
+324,Bagmati Rural Municipality,Lalitpur,Bagmati
+325,Godawari Municipality,Lalitpur,Bagmati
+326,Konjyoson Rural Municipality,Lalitpur,Bagmati
+327,Lalitpur Metropolitan City,Lalitpur,Bagmati
+328,Mahalaxmi Municipality,Lalitpur,Bagmati
+329,Mahankal Rural Municipality,Lalitpur,Bagmati
+330,Bagmati Rural Municipality,Makwanpur,Bagmati
+331,Bakaiya Rural Municipality,Makwanpur,Bagmati
+332,Bhimphedi Rural Municipality,Makwanpur,Bagmati
+333,Hetauda Sub-Metropolitan City,Makwanpur,Bagmati
+334,Indrasarowar Rural Municipality,Makwanpur,Bagmati
+335,Kailash Rural Municipality,Makwanpur,Bagmati
+336,Makawanpurgadhi Rural Municipality,Makwanpur,Bagmati
+337,Manahari Rural Municipality,Makwanpur,Bagmati
+338,Raksirang Rural Municipality,Makwanpur,Bagmati
+339,Thaha Municipality,Makwanpur,Bagmati
+340,Belkotgadhi Municipality,Nuwakot,Bagmati
+341,Bidur Municipality,Nuwakot,Bagmati
+342,Dupcheshwar Rural Municipality,Nuwakot,Bagmati
+343,Kakani Rural Municipality,Nuwakot,Bagmati
+344,Kispang Rural Municipality,Nuwakot,Bagmati
+345,Likhu Rural Municipality,Nuwakot,Bagmati
+346,Myagang Rural Municipality,Nuwakot,Bagmati
+347,Panchakanya Rural Municipality,Nuwakot,Bagmati
+348,Shivapuri Rural Municipality,Nuwakot,Bagmati
+349,Suryagadhi Rural Municipality,Nuwakot,Bagmati
+350,Tadi Rural Municipality,Nuwakot,Bagmati
+351,Tarkeshwar Rural Municipality,Nuwakot,Bagmati
+352,Doramba Rural Municipality,Ramechhap,Bagmati
+353,Gokulganga Rural Municipality,Ramechhap,Bagmati
+354,Khandadevi Rural Municipality,Ramechhap,Bagmati
+355,Likhu Rural Municipality,Ramechhap,Bagmati
+356,Manthali Municipality,Ramechhap,Bagmati
+357,Ramechhap Municipality,Ramechhap,Bagmati
+358,Sunapati Rural Municipality,Ramechhap,Bagmati
+359,Umakunda Rural Municipality,Ramechhap,Bagmati
+360,Aamachhodingmo Rural Municipality,Rasuwa,Bagmati
+361,Gosaikunda Rural Municipality,Rasuwa,Bagmati
+362,Kalika Rural Minicipality,Rasuwa,Bagmati
+363,Naukunda Rural Municipality,Rasuwa,Bagmati
+364,Uttargaya Rural Municipality,Rasuwa,Bagmati
+365,Dudhauli Municipality,Sindhuli,Bagmati
+366,Ghyanglekh Rural Municipality,Sindhuli,Bagmati
+367,Golanjor Rural Municipality,Sindhuli,Bagmati
+368,Hariharpur Gadhi Rural Municipality,Sindhuli,Bagmati
+369,Kamalamai Municipality,Sindhuli,Bagmati
+370,Marin Rural Municipality,Sindhuli,Bagmati
+371,Phikkal Rural Municipality,Sindhuli,Bagmati
+372,Sunkoshi Rural Municipality,Sindhuli,Bagmati
+373,Tinpatan Rural Municipality,Sindhuli,Bagmati
+374,Bahrabise Municipality,Sindhupalchowk,Bagmati
+375,Balephi Rural Municipality,Sindhupalchowk,Bagmati
+376,Bhotekoshi Rural Municipality,Sindhupalchowk,Bagmati
+377,Chautara Sangachowkgadhi Municipality,Sindhupalchowk,Bagmati
+378,Helambu Rural Municipality,Sindhupalchowk,Bagmati
+379,Indrawati Rural Municipality,Sindhupalchowk,Bagmati
+380,Jugal Rural Municipality,Sindhupalchowk,Bagmati
+381,Lisankhu Pakhar Rural Municipality,Sindhupalchowk,Bagmati
+382,Melamchi Municipality,Sindhupalchowk,Bagmati
+383,Panchpokhari Thangpal Rural Municipality,Sindhupalchowk,Bagmati
+384,Sunkoshi Rural Municipality,Sindhupalchowk,Bagmati
+385,Tripurasundari Rural Municipality,Sindhupalchowk,Bagmati
+386,Badigad Rural Municipality,Baglung,Gandaki
+387,Baglung Municipality,Baglung,Gandaki
+388,Bareng Rural Municipality,Baglung,Gandaki
+389,Dhorpatan Municipality,Baglung,Gandaki
+390,Galkot Municipality,Baglung,Gandaki
+391,Jaimuni Municipality,Baglung,Gandaki
+392,Khathekhola Rural Municipality,Baglung,Gandaki
+393,Nisikhola Rural Municipality,Baglung,Gandaki
+394,Taman Khola Rural Municipality,Baglung,Gandaki
+395,Tara Khola Rural Municipality,Baglung,Gandaki
+396,Aarughat Rural Municipality,Gorkha,Gandaki
+397,Ajirkot Rural Municipality,Gorkha,Gandaki
+398,Bhimsen Rural Municipality,Gorkha,Gandaki
+399,Chum Nubri Rural Municipality,Gorkha,Gandaki
+400,Dharche Rural Municipality,Gorkha,Gandaki
+401,Gandaki Rural Municipality,Gorkha,Gandaki
+402,Gorkha Municipality,Gorkha,Gandaki
+403,Palungtar Municipality,Gorkha,Gandaki
+404,Sahid Lakhan Rural Municipality,Gorkha,Gandaki
+405,Siranchok Rural Municipality,Gorkha,Gandaki
+406,Sulikot Rural Municipality,Gorkha,Gandaki
+407,Annapurna Rural Municipality,Kaski,Gandaki
+408,Machhapuchchhre Rural Municipality,Kaski,Gandaki
+409,Madi Rural Municipality,Kaski,Gandaki
+410,Pokhara Metropolitan City,Kaski,Gandaki
+411,Rupa Rural Municipality,Kaski,Gandaki
+412,Besisahar Municipality,Lamjung,Gandaki
+413,Dordi Rural Municipality,Lamjung,Gandaki
+414,Dudhpokhari Rural Municipality,Lamjung,Gandaki
+415,Kwhlosothar Rural Municipality,Lamjung,Gandaki
+416,Madhya Nepal Municipality,Lamjung,Gandaki
+417,Marsyandi Rural Municipality,Lamjung,Gandaki
+418,Rainas Municipality,Lamjung,Gandaki
+419,Sundarbazar Municipality,Lamjung,Gandaki
+420,Chame Rural Municipality,Manang,Gandaki
+421,Manang Ngisyang Rural Municipality,Manang,Gandaki
+422,Narpa Bhumi Rural Municipality,Manang,Gandaki
+423,Nashon Rural Municipality,Manang,Gandaki
+424,Baragung Muktichhetra Rural Municipality,Mustang,Gandaki
+425,Dalome Rural Municipality,Mustang,Gandaki
+426,Gharpajhong Rural Municipality,Mustang,Gandaki
+427,Lomanthang Rural Municipality,Mustang,Gandaki
+428,Thasang Rural Municipality,Mustang,Gandaki
+429,Annapurna Rural Municipality,Myagdi,Gandaki
+430,Beni Municipality,Myagdi,Gandaki
+431,Dhaulagiri Rural Municipality,Myagdi,Gandaki
+432,Malika Rural Municipality,Myagdi,Gandaki
+433,Mangala Rural Municipality,Myagdi,Gandaki
+434,Raghuganga Rural Municipality,Myagdi,Gandaki
+435,Binayi Tribeni Rural Municipality,Nawalparasi (State 4),Gandaki
+436,Bulingtar Rural Municipality,Nawalparasi (State 4),Gandaki
+437,Bungdikali Rural Municipality,Nawalparasi (State 4),Gandaki
+438,Devachuli Municipality,Nawalparasi (State 4),Gandaki
+439,Gaindakot Municipality,Nawalparasi (State 4),Gandaki
+440,Hupsekot Rural Municipality,Nawalparasi (State 4),Gandaki
+441,Kawasoti Municipality,Nawalparasi (State 4),Gandaki
+442,Madhyabindu Municipality,Nawalparasi (State 4),Gandaki
+443,Bihadi Rural Municipality,Parbat,Gandaki
+444,Jaljala Rural Municipality,Parbat,Gandaki
+445,Kushma Municipality,Parbat,Gandaki
+446,Mahashila Rural Municipality,Parbat,Gandaki
+447,Modi Rural Municipality,Parbat,Gandaki
+448,Paiyun Rural Municipality,Parbat,Gandaki
+449,Phalewas Municipality,Parbat,Gandaki
+450,Aandhikhola Rural Municipality,Syangja,Gandaki
+451,Arjun Chaupari Rural Municipality,Syangja,Gandaki
+452,Bhirkot Municipality,Syangja,Gandaki
+453,Biruwa Rural Municipality,Syangja,Gandaki
+454,Chapakot Municipality,Syangja,Gandaki
+455,Fedikhola Rural Municipality,Syangja,Gandaki
+456,Galyang Municipality,Syangja,Gandaki
+457,Harinas Rural Municipality,Syangja,Gandaki
+458,Kaligandaki Rural Municipality,Syangja,Gandaki
+459,Putalibazar Municipality,Syangja,Gandaki
+460,Waling Municipality,Syangja,Gandaki
+461,Anbu Khaireni Rural Municipality,Tanahun,Gandaki
+462,Bandipur Rural Municipality,Tanahun,Gandaki
+463,Bhanu Municipality,Tanahun,Gandaki
+464,Bhimad Municipality,Tanahun,Gandaki
+465,Byas Municipality,Tanahun,Gandaki
+466,Devghat Rural Municipality,Tanahun,Gandaki
+467,Ghiring Rural Municipality,Tanahun,Gandaki
+468,Myagde Rural Municipality,Tanahun,Gandaki
+469,Rhishing Rural Municipality,Tanahun,Gandaki
+470,Shuklagandaki Municipality,Tanahun,Gandaki
+471,Bhumikasthan Municipality,Arghakhanchi,Lumbini
+472,Chhatradev Rural Municipality,Arghakhanchi,Lumbini
+473,Malarani Rural Municipality,Arghakhanchi,Lumbini
+474,Panini Rural Municipality,Arghakhanchi,Lumbini
+475,Sandhikharka Municipality,Arghakhanchi,Lumbini
+476,Sitganga Municipality,Arghakhanchi,Lumbini
+477,Baijanath Rural Municipality,Banke,Lumbini
+478,Duduwa Rural Municipality,Banke,Lumbini
+479,Janaki Rural Municipality,Banke,Lumbini
+480,Khajura Rural Municipality,Banke,Lumbini
+481,Kohalpur Municipality,Banke,Lumbini
+482,Narainapur Rural Municipality,Banke,Lumbini
+483,Nepalgunj Sub-Metropolitan City,Banke,Lumbini
+484,Rapti-Sonari Rural Municipality,Banke,Lumbini
+485,Badhaiyatal Rural Municipality,Bardiya,Lumbini
+486,Barbardiya Municipality,Bardiya,Lumbini
+487,Basgadhi Municipality,Bardiya,Lumbini
+488,Geruwa Rural Municipality,Bardiya,Lumbini
+489,Gulariya Municipality,Bardiya,Lumbini
+490,Madhuwan Municipality,Bardiya,Lumbini
+491,Rajapur Municipality,Bardiya,Lumbini
+492,Thakurbaba Municipality,Bardiya,Lumbini
+493,Babai Rural Municipality,Dang,Lumbini
+494,Banglachuli Rural Municipality,Dang,Lumbini
+495,Dangisharan Rural Municipality,Dang,Lumbini
+496,Gadhawa Rural Municipality,Dang,Lumbini
+497,Ghorahi Sub-Metropolitan City,Dang,Lumbini
+498,Lamahi Municipality,Dang,Lumbini
+499,Rajpur Rural Municipality,Dang,Lumbini
+500,Rapti Rural Municipality,Dang,Lumbini
+501,Shantinagar Rural Municipality,Dang,Lumbini
+502,Tulsipur Sub-Metropolitan City,Dang,Lumbini
+503,Chandrakot,Gulmi,Lumbini
+504,Chatrakot Rural Municipality,Gulmi,Lumbini
+505,Dhurkot Rural Municipality,Gulmi,Lumbini
+506,Gulmidarbar Rural Municipality,Gulmi,Lumbini
+507,Isma Rural Municipality,Gulmi,Lumbini
+508,Kaligandaki Rural Municipality,Gulmi,Lumbini
+509,Madane Rural Municipality,Gulmi,Lumbini
+510,Malika Rural Municipality,Gulmi,Lumbini
+511,Musikot Municipality,Gulmi,Lumbini
+512,Resunga Municipality,Gulmi,Lumbini
+513,Ruru Rural Municipality,Gulmi,Lumbini
+514,Satyawati Rural Municipality,Gulmi,Lumbini
+515,Banganga Municipality,Kapilvastu,Lumbini
+516,Bijaynagar Rural Municipality,Kapilvastu,Lumbini
+517,Buddhabhumi Municipality,Kapilvastu,Lumbini
+518,Kapilvastu Municipality,Kapilvastu,Lumbini
+519,Krishnanagar Municipality,Kapilvastu,Lumbini
+520,Maharajgunj Municipality,Kapilvastu,Lumbini
+521,Mayadevi Rural Municipality,Kapilvastu,Lumbini
+522,Shivaraj Municipality,Kapilvastu,Lumbini
+523,Suddhodhan Rural Municipality,Kapilvastu,Lumbini
+524,Yashodhara Rural Municipality,Kapilvastu,Lumbini
+525,Bardghat Municipality,Nawalparasi West,Lumbini
+526,Palhinandan Rural Municipality,Nawalparasi West,Lumbini
+527,Pratappur Rural Municipality,Nawalparasi West,Lumbini
+528,Ramgram Municipality,Nawalparasi West,Lumbini
+529,Sarawal Rural Municipality,Nawalparasi West,Lumbini
+530,Sunwal Municipality,Nawalparasi West,Lumbini
+531,Susta Rural Municipality,Nawalparasi West,Lumbini
+532,Bagnaskali Rural Municipality,Palpa,Lumbini
+533,Mathagadi Rural Municipality,Palpa,Lumbini
+534,Nisdi Rural Municipality,Palpa,Lumbini
+535,Purbakhola Rural Municipality,Palpa,Lumbini
+536,Rainadevi Chhahara Rural Municipality,Palpa,Lumbini
+537,Rambha Rural Municipality,Palpa,Lumbini
+538,Rampur Municipality,Palpa,Lumbini
+539,Ripdikot Rural Municipality,Palpa,Lumbini
+540,Tansen Municipality,Palpa,Lumbini
+541,Tinahu Rural Municipality,Palpa,Lumbini
+542,Airawati Rural Municipality,Pyuthan,Lumbini
+543,Gaumukhi Rural Municipality,Pyuthan,Lumbini
+544,Jhimruk Rural Municipality,Pyuthan,Lumbini
+545,Mallarani Rural Municipality,Pyuthan,Lumbini
+546,Mandavi Rural Municipality,Pyuthan,Lumbini
+547,Naubahini Rural Municipality,Pyuthan,Lumbini
+548,Pyuthan Municipality,Pyuthan,Lumbini
+549,Sarumarani Rural Municipality,Pyuthan,Lumbini
+550,Sworgadwari Municipality,Pyuthan,Lumbini
+551,Gangadev Rural Municipality,Rolpa,Lumbini
+552,Lungri Rural Municipality,Rolpa,Lumbini
+553,Madi Rural Municipality,Rolpa,Lumbini
+554,Paribartan Rural Municipality,Rolpa,Lumbini
+555,Rolpa Municipality,Rolpa,Lumbini
+556,Runtigadhi Rural Municipality,Rolpa,Lumbini
+557,Sunchhahari Rural Municipality,Rolpa,Lumbini
+558,Sunilsmiriti Rural Municipality,Rolpa,Lumbini
+559,Thawang Rural Municipality,Rolpa,Lumbini
+560,Triveni Rural Municipality,Rolpa,Lumbini
+561,Bhume Rural Municipality,Rukum (State 5),Lumbini
+562,Putha Uttarganga Rural Municipality,Rukum (State 5),Lumbini
+563,Sisne Rural Municipality,Rukum (State 5),Lumbini
+564,Butwal Sub-Metropolitan City,Rupandehi,Lumbini
+565,Devdaha Municipality,Rupandehi,Lumbini
+566,Gaidahawa Rural Municipality,Rupandehi,Lumbini
+567,Kanchan Rural Municipality,Rupandehi,Lumbini
+568,Kotahimai Rural Municipality,Rupandehi,Lumbini
+569,Lumbini Sanskritik Municipality,Rupandehi,Lumbini
+570,Marchbari Rural Municipality,Rupandehi,Lumbini
+571,Mayadevi Rural Municipality,Rupandehi,Lumbini
+572,Omsatiya Rural Municipality,Rupandehi,Lumbini
+573,Rohini Rural Municipality,Rupandehi,Lumbini
+574,Sainamaina Municipality,Rupandehi,Lumbini
+575,Sammarimai Rural Municipality,Rupandehi,Lumbini
+576,Siddharthnagar Municipality,Rupandehi,Lumbini
+577,Siyari Rural Municipality,Rupandehi,Lumbini
+578,Suddodhan Rural Municipality,Rupandehi,Lumbini
+579,Tilottama Municipality,Rupandehi,Lumbini
+580,Aathbis Municipality,Dailekh,Karnali
+581,Bhagawatimai Rural Municipality,Dailekh,Karnali
+582,Bhairabi Rural Municipality,Dailekh,Karnali
+583,Chamunda Bindrasaini Municipality,Dailekh,Karnali
+584,Dullu Municipality,Dailekh,Karnali
+585,Dungeshwar Rural Municipality,Dailekh,Karnali
+586,Gurans Rural Municipality,Dailekh,Karnali
+587,Mahabu Rural Municipality,Dailekh,Karnali
+588,Narayan Municipality,Dailekh,Karnali
+589,Naumule Rural Municipality,Dailekh,Karnali
+590,Thantikandh Rural Municipality,Dailekh,Karnali
+591,Chharka Tangsong Rural Municipality,Dolpa,Karnali
+592,Dolpo Buddha Rural Municipality,Dolpa,Karnali
+593,Jagadulla Rural Municipality,Dolpa,Karnali
+594,Kaike Rural Municipality,Dolpa,Karnali
+595,Mudkechula Rural Municipality,Dolpa,Karnali
+596,She Phoksundo Rural Municipality,Dolpa,Karnali
+597,Thuli Bheri Municipality,Dolpa,Karnali
+598,Tripura Sundari Municipality,Dolpa,Karnali
+599,Adanchuli Rural Municipality,Humla,Karnali
+600,Chankheli Rural Municipality,Humla,Karnali
+601,Kharpunath Rural Municipality,Humla,Karnali
+602,Namkha Rural Municipality,Humla,Karnali
+603,Sarkegad Rural Municipality,Humla,Karnali
+604,Simkot Rural Municipality,Humla,Karnali
+605,Tanjakot Rural Municipality,Humla,Karnali
+606,Barekot Rural Municipality,Jajarkot,Karnali
+607,Bheri Municipality,Jajarkot,Karnali
+608,Chhedagad Municipality,Jajarkot,Karnali
+609,Junichande Rural Municipality,Jajarkot,Karnali
+610,Kushe Rural Municipality,Jajarkot,Karnali
+611,Nalgad Municipality,Jajarkot,Karnali
+612,Shivalaya Rural Municipality,Jajarkot,Karnali
+613,Chandannath Municipality,Jumla,Karnali
+614,Guthichaur Rural Municipality,Jumla,Karnali
+615,Hima Rural Municipality,Jumla,Karnali
+616,Kankasundari Rural Municipality,Jumla,Karnali
+617,Patarasi Rural Municipality,Jumla,Karnali
+618,Sinja Rural Municipality,Jumla,Karnali
+619,Tatopani Rural Municipality,Jumla,Karnali
+620,Tila Rural Municipality,Jumla,Karnali
+621,Khandachakra Municipality,Kalikot,Karnali
+622,Mahawai Rural Municipality,Kalikot,Karnali
+623,Narharinath Rural Municipality,Kalikot,Karnali
+624,Pachaljharana Rural Municipality,Kalikot,Karnali
+625,Palata Rural Municipality,Kalikot,Karnali
+626,Raskot Municipality,Kalikot,Karnali
+627,Sanni Triveni Rural Municipality,Kalikot,Karnali
+628,Shubha Kalika Rural Municipality,Kalikot,Karnali
+629,Tilagufa Municipality,Kalikot,Karnali
+630,Chhayanath Rara Municipality,Mugu,Karnali
+631,Khatyad Rural Municipality,Mugu,Karnali
+632,Mugum Karmarong Rural Municipality,Mugu,Karnali
+633,Soru Rural Municipality,Mugu,Karnali
+634,Bagchaur Municipality,Salyan,Karnali
+635,Bangad Kupinde Municipality,Salyan,Karnali
+636,Chhatreshwori Rural Municipality,Salyan,Karnali
+637,Darma Rural Municipality,Salyan,Karnali
+638,Kalimati Rural Municipality,Salyan,Karnali
+639,Kapurkot Rural Municipality,Salyan,Karnali
+640,Kumakh Rural Municipality,Salyan,Karnali
+641,Shaarda Municipality,Salyan,Karnali
+642,Tribeni Rural Municipality,Salyan,Karnali
+643,Barahatal Rural Municipality,Surkhet,Karnali
+644,Bheriganga Municipality,Surkhet,Karnali
+645,Birendranagar Municipality,Surkhet,Karnali
+646,Chaukune Rural Municipality,Surkhet,Karnali
+647,Chingad Rural Municipality,Surkhet,Karnali
+648,Gurbha Kot Municipality,Surkhet,Karnali
+649,Lekbesi Municipality,Surkhet,Karnali
+650,Panchapuri Municipality,Surkhet,Karnali
+651,Simta Rural Municipality,Surkhet,Karnali
+652,Aathbiskot Municipality,Western Rukum,Karnali
+653,Banphikot Rural Municipality,Western Rukum,Karnali
+654,Chaurjahari Municipality,Western Rukum,Karnali
+655,Musikot Municipality,Western Rukum,Karnali
+656,Sani Bheri Rural Municipality,Western Rukum,Karnali
+657,Tribeni Rural Municipality,Western Rukum,Karnali
+658,Bannigadi Jayagad Rural Municipality,Aachham,Sudurpashchim
+659,Chaurpati Rural Municipality,Aachham,Sudurpashchim
+660,Dhukari Rural Municipality,Aachham,Sudurpashchim
+661,Kamalbazar Municipality,Aachham,Sudurpashchim
+662,Mangalsen Municipality,Aachham,Sudurpashchim
+663,Mellekh Rural Municipality,Aachham,Sudurpashchim
+664,Panchadeval Binayak Municipality,Aachham,Sudurpashchim
+665,Ramaroshan Rural Municipality,Aachham,Sudurpashchim
+666,Sanphebagar Municipality,Aachham,Sudurpashchim
+667,Turmakhand Rural Municipality,Aachham,Sudurpashchim
+668,Dasharathchand Municipality,Baitadi,Sudurpashchim
+669,Dilasaini Rural Municipality,Baitadi,Sudurpashchim
+670,Dogdakedar Rural Municipality,Baitadi,Sudurpashchim
+671,Melauli Municipality,Baitadi,Sudurpashchim
+672,Pancheshwor Rural Municipality,Baitadi,Sudurpashchim
+673,Patan Municipality,Baitadi,Sudurpashchim
+674,Purchaudi Municipality,Baitadi,Sudurpashchim
+675,Shivanath Rural Municipality,Baitadi,Sudurpashchim
+676,Sigas Rural Municipality,Baitadi,Sudurpashchim
+677,Sunarya Rural Municipality,Baitadi,Sudurpashchim
+678,Bitthadchir Rural Municipality,Bajhang,Sudurpashchim
+679,Bungal Municipality,Bajhang,Sudurpashchim
+680,Chhabispathivera Rural Municipality,Bajhang,Sudurpashchim
+681,Durgathali Rural Municipality,Bajhang,Sudurpashchim
+682,Jayaprithvi Municipality,Bajhang,Sudurpashchim
+683,Kanda Rural Municipality,Bajhang,Sudurpashchim
+684,Kedarsyu Rural Municipality,Bajhang,Sudurpashchim
+685,Khaptadchhanna Rural Municipality,Bajhang,Sudurpashchim
+686,Masta Rural Municipality,Bajhang,Sudurpashchim
+687,Surma Rural Municipality,Bajhang,Sudurpashchim
+688,Talkot Rural Municipality,Bajhang,Sudurpashchim
+689,Thalara Rural Municipality,Bajhang,Sudurpashchim
+690,Badimalika Municipality,Bajura,Sudurpashchim
+691,Budhiganga Municipality,Bajura,Sudurpashchim
+692,Budhinanda Municipality,Bajura,Sudurpashchim
+693,Chhededaha Rural Municipality,Bajura,Sudurpashchim
+694,Gaumul Rural Municipality,Bajura,Sudurpashchim
+695,Himali Rural Municipality,Bajura,Sudurpashchim
+696,Pandav Gufa Rural Municipality,Bajura,Sudurpashchim
+697,Swamikartik Rural Municipality,Bajura,Sudurpashchim
+698,Triveni Municipality,Bajura,Sudurpashchim
+699,Aalital Rural Municipality,Dadeldhura,Sudurpashchim
+700,Ajayameru Rural Municipality,Dadeldhura,Sudurpashchim
+701,Amargadhi Municipality,Dadeldhura,Sudurpashchim
+702,Bhageshwor Rural Municipality,Dadeldhura,Sudurpashchim
+703,Ganyapadhura Rural Municipality,Dadeldhura,Sudurpashchim
+704,Navadurga Rural Municipality,Dadeldhura,Sudurpashchim
+705,Parshuram Municipality,Dadeldhura,Sudurpashchim
+706,Apihimal Rural Municipality,Darchula,Sudurpashchim
+707,Byans Rural Municipality,Darchula,Sudurpashchim
+708,Duhun Rural Municipality,Darchula,Sudurpashchim
+709,Lekam Rural Municipality,Darchula,Sudurpashchim
+710,Mahakali Municipality,Darchula,Sudurpashchim
+711,Malikarjun Rural Municipality,Darchula,Sudurpashchim
+712,Marma Rural Municipality,Darchula,Sudurpashchim
+713,Naugadh Rural Municipality,Darchula,Sudurpashchim
+714,Shailyashikhar Municipality,Darchula,Sudurpashchim
+715,Aadarsha Rural Municipality,Doti,Sudurpashchim
+716,Badikedar Rural Municipality,Doti,Sudurpashchim
+717,Bogatan Rural Municipality,Doti,Sudurpashchim
+718,Dipayal Silgadhi Municipality,Doti,Sudurpashchim
+719,Jorayal Rural Municipality,Doti,Sudurpashchim
+720,Kisingh Rural Municipality,Doti,Sudurpashchim
+721,Purbichauki Rural Municipality,Doti,Sudurpashchim
+722,Sayal Rural Municipality,Doti,Sudurpashchim
+723,Shikhar Municipality,Doti,Sudurpashchim
+724,Bardgoriya Rural Municipality,Kailali,Sudurpashchim
+725,Bhajani Municipality,Kailali,Sudurpashchim
+726,Chure Rural Municipality,Kailali,Sudurpashchim
+727,Dhangadhi Sub-Metropolitan City,Kailali,Sudurpashchim
+728,Gauriganga Municipality,Kailali,Sudurpashchim
+729,Ghodaghodi Municipality,Kailali,Sudurpashchim
+730,Godawari Municipality,Kailali,Sudurpashchim
+731,Janaki Rural Municipality,Kailali,Sudurpashchim
+732,Joshipur Rural Municipality,Kailali,Sudurpashchim
+733,Kailari Rural Municipality,Kailali,Sudurpashchim
+734,Lamkichuha Municipality,Kailali,Sudurpashchim
+735,Mohanyal Rural Municipality,Kailali,Sudurpashchim
+736,Tikapur Municipality,Kailali,Sudurpashchim
+737,Bedkot Municipality,Kanchanpur,Sudurpashchim
+738,Belauri Municipality,Kanchanpur,Sudurpashchim
+739,Beldandi Rural Municipality,Kanchanpur,Sudurpashchim
+740,Bheemdatta Municipality,Kanchanpur,Sudurpashchim
+741,Dodhara Chandani Municipality,Kanchanpur,Sudurpashchim
+742,Krishnapur Municipality,Kanchanpur,Sudurpashchim
+743,Laljhadi Rural Municipality,Kanchanpur,Sudurpashchim
+744,Punarbas Municipality,Kanchanpur,Sudurpashchim
+745,Shuklaphanta Municipality,Kanchanpur,Sudurpashchim

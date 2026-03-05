@@ -1,0 +1,108 @@
+id,crop_name,local_name,crop_type,category,altitude_zone,suitable_season,main_growing_regions,notes
+1,Rice (Paddy),Dhan,Food Crop,Cereal,"Terai, Siwalik, Mid-Hills",Barkhe,"Jhapa, Morang, Sunsari, Chitwan, Rupandehi, all Terai districts","Staple food; lowland paddy in Terai, upland rice in hills"
+2,Wheat,Gahu,Food Crop,Cereal,"Terai, Siwalik, Mid-Hills",Hiunde,All Terai and hill districts,Second most important cereal; winter crop
+3,Maize,Makai,Food Crop,Cereal,All zones,Barkhe,"Mid-Hills nationwide, Terai, Siwalik",Most widely grown crop by area; staple in hills
+4,Finger Millet,Kodo,Food Crop,Cereal,"Mid-Hills, High-Hills",Barkhe,"Karnali, Sudurpashchim, Mid-Hills",Drought-tolerant; staple of remote hills
+5,Barley,Jau,Food Crop,Cereal,"High-Hills, Mountain","Barkhe, Hiunde","Mustang, Humla, Dolpa, Jumla, Solukhumbu",Cold-tolerant; grown at high altitudes up to 4500m
+6,Buckwheat,Phapar,Food Crop,Cereal,"High-Hills, Mountain",Barkhe,"Dolpa, Humla, Mustang, Solukhumbu, Sankhuwasabha",Short growing season; important in remote mountain areas
+7,Sorghum,Junar,Food Crop,Cereal,"Terai, Siwalik",Barkhe,Terai and inner Terai districts,Drought-tolerant cereal; limited cultivation
+8,Lentil,Masur,Food Crop,Pulse,"Terai, Mid-Hills",Hiunde,All Terai districts; major export pulse,Largest exported pulse; Terai plains
+9,Chickpea,Chana,Food Crop,Pulse,Terai,Hiunde,"Bara, Rautahat, Sarlahi, Rupandehi",Winter pulse; rain-fed in Terai
+10,Black Gram (Urad),Maas,Food Crop,Pulse,"Terai, Siwalik, Mid-Hills",Barkhe,Terai and lower hills,Summer pulse; protein-rich
+11,Green Gram (Mung),Moong,Food Crop,Pulse,"Terai, Siwalik","Barkhe, Grishma",Terai districts; two crops per year possible,Fast-maturing; grown twice a year
+12,Pigeon Pea,Rahar,Food Crop,Pulse,"Terai, Siwalik",Barkhe,"Rupandehi, Kapilvastu, Banke, Bardiya",Perennial shrub grown as annual
+13,Faba Bean,Bakula,Food Crop,Pulse,Mid-Hills,Hiunde,Mid-Hill districts across Nepal,Winter legume; intercropped with cereals
+14,Cowpea,Bodi,Food Crop,Pulse,"Terai, Siwalik",Barkhe,Terai and lower Siwalik,Dual-purpose (grain and fodder)
+15,Soybean,Bhatmas,Cash Crop,Pulse,"Terai, Mid-Hills",Barkhe,"Chitwan, Rupandehi, Jhapa, Morang, Mid-Hills",High-value protein crop; growing export demand
+16,Field Pea,Kerau,Food Crop,Pulse,"Mid-Hills, High-Hills",Hiunde,Mid and High-Hill districts nationwide,Winter legume; vegetable and grain use
+17,Mustard / Rapeseed,Tori / Rayo,Cash Crop,Oilseed,"Terai, Siwalik, Mid-Hills",Hiunde,All Terai and Mid-Hill districts; major oilseed,"Most important oilseed; ~143,000 MT/year production"
+18,Sesame,Til,Cash Crop,Oilseed,Terai,Barkhe,"Saptari, Siraha, Dhanusha, Mahottari, inner Terai",High-value oilseed; export potential
+19,Sunflower,Suryamukhi,Cash Crop,Oilseed,"Terai, Siwalik","Barkhe, Hiunde","Chitwan, Rupandehi, Nawalparasi",Emerging commercial oilseed
+20,Linseed (Flax),Aalsi,Cash Crop,Oilseed,"Mid-Hills, Terai",Hiunde,Mid-Hills across Nepal,Traditional oilseed; also used for fiber
+21,Groundnut (Peanut),Batamashar,Cash Crop,Oilseed,"Terai, Siwalik",Barkhe,"Chitwan, Nawalparasi, Rupandehi, Dang",High-value legume-oilseed; good market demand
+22,Sugarcane,Ukhu,Cash Crop,Industrial,Terai,Perennial,"Rupandehi, Kapilvastu, Bara, Rautahat, Nawalparasi, Chitwan",Major industrial crop; sugar mills in Terai
+23,Jute,Nala,Cash Crop,Fiber,Terai,Barkhe,"Saptari, Siraha, Morang, Sunsari, Jhapa",Golden fiber; exported raw; eastern Terai
+24,Tea,Chiya,Cash Crop,Industrial,Mid-Hills,Perennial,"Ilam, Panchthar, Dhankuta, Terhathum, Sindhupalchok, Kaski",Orthodox and CTC tea; major export earner
+25,Coffee,Kafi,Cash Crop,Industrial,Mid-Hills,Perennial,"Gulmi, Palpa, Syangja, Kaski, Kavre, Nuwakot, Arghakhanchi",Specialty arabica; growing export market
+26,Tobacco,Surti,Cash Crop,Industrial,Terai,"Barkhe, Hiunde","Sunsari, Morang, Jhapa",Commercial crop; mostly for domestic cigarette industry
+27,Cotton,Kapas,Cash Crop,Fiber,Terai,Barkhe,"Rupandehi, Kapilvastu, Banke (limited)",Limited cultivation; mostly replaced by imports
+28,Large Cardamom,Alaichi,Cash Crop,Spice,"High-Hills, Mid-Hills",Perennial,"Taplejung, Panchthar, Ilam, Sankhuwasabha, Khotang",Nepal is world's 3rd largest producer; top export earner
+29,Ginger,Aduwa,Cash Crop,Spice,"Mid-Hills, Siwalik",Barkhe,"Ilam, Sindhupalchok, Dhading, Gorkha, Udayapur, Palpa",Major spice export; high demand in India
+30,Turmeric,Besar / Haldi,Cash Crop,Spice,"Terai, Siwalik, Mid-Hills",Barkhe,"Sindhuli, Udayapur, Ilam, Dang, Surkhet",Export spice; also used in Ayurveda
+31,Coriander,Dhania,Food Crop,Spice,"Terai, Mid-Hills","Hiunde, Grishma",Terai and lower hill districts,Leaves and seeds both used
+32,Cumin,Jeera,Food Crop,Spice,"Terai, Siwalik",Hiunde,Terai districts,Rabi spice crop
+33,Fenugreek,Methi,Food Crop,Spice,"Terai, Mid-Hills",Hiunde,Widespread across Nepal,Leaves and seeds used; multipurpose
+34,Timur (Sichuan Pepper),Timur,Cash Crop,Spice,Mid-Hills,Perennial,"Palpa, Gulmi, Kaski, Lamjung, Gorkha, Parbat",High-value endemic spice; wild harvested and cultivated
+35,Bay Leaf,Tejpat,Cash Crop,Spice,Mid-Hills,Perennial,"Dolakha, Sindhupalchok, Lamjung, Gorkha",Export spice; mostly wild-harvested
+36,Chili,Khursani,Food Crop,Spice,"Terai, Siwalik, Mid-Hills",Barkhe,Terai and Siwalik widely,Both fresh vegetable and dried spice
+37,Garlic,Lasun,Food Crop,Spice,"Terai, Mid-Hills",Hiunde,Terai and Mid-Hills nationwide,Spice and medicinal use
+38,Black Pepper,Marich,Cash Crop,Spice,"Terai, Siwalik",Perennial,"Chitwan, Makwanpur, Udayapur, eastern Terai",Emerging high-value cash crop
+39,Cinnamon,Dalchini,Cash Crop,Spice,"Siwalik, Mid-Hills",Perennial,"Chitwan, Makwanpur, Sindhuli",Wild-harvested; growing commercial cultivation
+40,Small Cardamom,Sukumel,Cash Crop,Spice,Mid-Hills,Perennial,"Ilam, Kaski (limited)",Less common than large cardamom
+41,Potato,Aalu,Food Crop,Vegetable,All zones,"Barkhe, Hiunde","Jumla, Dolpa, Solukhumbu, Mid-Hills, Terai (winter)",Most important vegetable; grown at all altitudes
+42,Tomato,Golbheda,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills","Barkhe, Grishma","Chitwan, Kavrepalanchok, Sindhuli, Terai widely",High-volume vegetable; major commercial crop
+43,Cauliflower,Cauli,Food Crop,Vegetable,"Mid-Hills, Terai","Hiunde, Barkhe","Kavrepalanchok, Sindhupalchok, Chitwan",High-value vegetable; exported to India
+44,Cabbage,Bandakopi,Food Crop,Vegetable,"Mid-Hills, Terai","Hiunde, Barkhe",Mid-Hills and Terai widely,Major commercial vegetable
+45,Broccoli,Hariyo Cauli,Cash Crop,Vegetable,Mid-Hills,"Hiunde, Barkhe","Kavrepalanchok, Kaski, Chitwan",Premium vegetable; growing export market
+46,Radish,Mula,Food Crop,Vegetable,All zones,"Hiunde, Barkhe",Nationwide,Fast-growing; widely consumed
+47,Carrot,Gajar,Food Crop,Vegetable,"Terai, Mid-Hills",Hiunde,"Mid-Hills, Terai winter crop",Winter vegetable; growing commercial demand
+48,Spinach,Palungo,Food Crop,Vegetable,All zones,"Hiunde, Barkhe",Nationwide; home gardens and commercial,Nutritious leafy vegetable
+49,Cucumber,Kakro,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills","Barkhe, Grishma",Terai and Siwalik,Summer vegetable; Zaid/Grishma crop in Terai
+50,Pumpkin,Farsi,Food Crop,Vegetable,All zones,Barkhe,Nationwide,Traditional vegetable; young leaves also eaten
+51,Bitter Gourd,Karela,Food Crop,Vegetable,"Terai, Siwalik",Barkhe,Terai widely,Summer vegetable; medicinal properties
+52,Bottle Gourd,Lauka,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills",Barkhe,Terai and lower hills,Common summer vegetable
+53,Eggplant / Brinjal,Bhanta,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills",Barkhe,Terai and Siwalik widely,Year-round in warmer areas
+54,Onion,Pyaj,Food Crop,Vegetable,"Terai, Siwalik","Hiunde, Grishma",Terai districts; large import deficit,High demand; Nepal imports large quantities
+55,French Beans,Simi,Food Crop,Vegetable,"Mid-Hills, Terai","Barkhe, Hiunde","Mid-Hills, Terai",Both pole and bush varieties
+56,Okra / Lady Finger,Bhindi,Food Crop,Vegetable,"Terai, Siwalik",Barkhe,Terai districts,Summer vegetable; warm season crop
+57,Watermelon,Tarbooja,Cash Crop,Vegetable,Terai,Grishma,"Chitwan, Rupandehi, Nawalparasi, Jhapa",High-value Zaid/Grishma cash crop
+58,Muskmelon / Cantaloupe,Kharbuja,Cash Crop,Vegetable,Terai,Grishma,Terai districts,Summer cash crop; high market value
+59,Sweet Potato,Sakharkhanda,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills",Barkhe,Lower hill and Terai,Nutritious root crop; drought tolerant
+60,Colocasia / Taro,Karkalo,Food Crop,Vegetable,"Mid-Hills, Terai",Barkhe,Mid-Hills widely; leaves and corms used,Traditional food; full plant edible
+61,Yam,Tarul,Food Crop,Vegetable,"Mid-Hills, Siwalik",Barkhe,Mid-Hills and Siwalik,Tuberous root vegetable
+62,Ridge Gourd,Ghiraula,Food Crop,Vegetable,"Terai, Siwalik, Mid-Hills",Barkhe,Terai and lower hills,Summer vegetable; common in home gardens
+63,Capsicum / Bell Pepper,Bhede Khursani,Cash Crop,Vegetable,"Mid-Hills, Terai","Barkhe, Hiunde","Kavrepalanchok, Chitwan, greenhouse cultivation",High-value vegetable; greenhouse grown off-season
+64,Asparagus,Kurilo,Cash Crop,Vegetable,"Terai, Siwalik",Perennial,"Chitwan, Rupandehi, Nawalparasi",High-value export vegetable; growing industry
+65,Leek,Liso Pyaj,Food Crop,Vegetable,"Mid-Hills, Terai",Hiunde,Mid-Hills and Terai,Winter vegetable
+66,Celery,Celery,Cash Crop,Vegetable,Mid-Hills,Hiunde,"Kavrepalanchok, Kaski",High-value niche crop
+67,Mango,Aap,Cash Crop,Fruit,"Terai, Siwalik",Perennial,"Bara, Rautahat, Nawalparasi, Rupandehi, Chitwan",Major commercial fruit; Terai plains
+68,Banana,Kera,Cash Crop,Fruit,"Terai, Siwalik",Perennial,"Chitwan, Nawalparasi, Rupandehi, eastern Terai",Year-round production; local and export
+69,Orange (Mandarin),Suntala,Cash Crop,Fruit,Mid-Hills,Perennial,"Sindhuli, Udayapur, Okhaldhunga, Dhankuta, Terhathum",Nepal's most important commercial fruit
+70,Lemon / Lime,Kagati,Cash Crop,Fruit,"Terai, Siwalik, Mid-Hills",Perennial,Terai and lower hills widely,Year-round fruit; high demand
+71,Guava,Ambaa,Cash Crop,Fruit,"Terai, Siwalik",Perennial,Terai districts,Common tropical fruit
+72,Papaya,Mewa,Cash Crop,Fruit,"Terai, Siwalik",Perennial,Terai districts,Fast-growing; tropical fruit
+73,Pineapple,Bhuin Katahar,Cash Crop,Fruit,"Siwalik, lower Mid-Hills",Perennial,"Chitwan, Makwanpur, Sindhuli, Udayapur",Commercial fruit; growing industry
+74,Litchi,Litchi,Cash Crop,Fruit,"Terai, Siwalik",Perennial,"Saptari, Sunsari, Morang, Jhapa",Premium fruit; short season; high value
+75,Apple,Syau,Cash Crop,Fruit,"High-Hills, Mountain",Perennial,"Mustang, Jumla, Dolpa, Manang, Dolakha, Sindhupalchok",High-altitude commercial fruit; Mustang famous
+76,Pear,Naspati,Cash Crop,Fruit,"Mid-Hills, High-Hills",Perennial,Mid-Hills across Nepal,Temperate fruit; grown alongside apple
+77,Peach,Aaru,Cash Crop,Fruit,Mid-Hills,Perennial,Mid-Hills across Nepal,Summer stone fruit
+78,Plum,Arubahadaa,Cash Crop,Fruit,Mid-Hills,Perennial,Mid-Hills,Stone fruit; grown in temperate hills
+79,Apricot,Khurmani,Cash Crop,Fruit,"High-Hills, Mountain",Perennial,"Mustang, Humla, Dolpa, Bajhang",High-altitude fruit; drought tolerant
+80,Walnut,Okhar,Cash Crop,Fruit,"High-Hills, Mid-Hills",Perennial,"Jumla, Kalikot, Mugu, Bajhang, Darchula, Mid-Hills",High-value nut; wild and cultivated
+81,Almond,Badam,Cash Crop,Fruit,High-Hills,Perennial,"Mustang, Humla, Bajhang (limited)",High-altitude nut; limited cultivation
+82,Grapes,Angoor,Cash Crop,Fruit,"Mid-Hills, High-Hills",Perennial,"Mustang, Gorkha, Kaski, Kavrepalanchok",Winemaking potential; Mustang wines emerging
+83,Strawberry,Bhui Aap,Cash Crop,Fruit,Mid-Hills,"Barkhe, Hiunde","Kavrepalanchok, Kaski, Lalitpur",High-value berry; short season
+84,Kiwifruit,Kiwi,Cash Crop,Fruit,Mid-Hills,Perennial,"Ilam, Panchthar, Kaski, Kavrepalanchok",Emerging export fruit; temperate hills
+85,Jackfruit,Kathar,Food Crop,Fruit,"Terai, Siwalik",Perennial,Terai and lower hills,Large tropical fruit; leaves used for fodder
+86,Pomegranate,Anar,Cash Crop,Fruit,"Terai, Siwalik, Mid-Hills",Perennial,"Rupandehi, Nawalparasi, Sindhuli",Drought-tolerant; growing commercial interest
+87,Avocado,Butter Fruit,Cash Crop,Fruit,"Mid-Hills, Siwalik",Perennial,"Chitwan, Kavrepalanchok, Kaski (emerging)",Emerging high-value crop; good potential
+88,Fig,Anjir,Cash Crop,Fruit,"Terai, Siwalik",Perennial,Terai and lower Siwalik,Underutilized; growing interest
+89,Persimmon,Haluwabed,Cash Crop,Fruit,Mid-Hills,Perennial,Mid-Hills across Nepal,Temperate fruit; good shelf life
+90,Yarsagumba (Cordyceps),Yarsagumba,Cash Crop,Medicinal/Herbal,Mountain,Barkhe,"Dolpa, Humla, Mugu, Jumla, Solukhumbu, Manang, Mustang",World's most expensive fungus; major foreign exchange earner
+91,Jatamansi (Spikenard),Jatamansi,Cash Crop,Medicinal/Herbal,"High-Hills, Mountain",Perennial,"Dolpa, Mugu, Humla, Bajhang, Darchula",Highly valued aromatic medicinal root; CITES listed
+92,Kutki (Picrorhiza),Kutki,Cash Crop,Medicinal/Herbal,Mountain,Perennial,"Jumla, Humla, Dolpa, Manang",High-altitude medicinal plant; anti-inflammatory
+93,Chirayito (Swertia),Chiraito,Cash Crop,Medicinal/Herbal,"High-Hills, Mountain",Barkhe,High-Hills nationwide; wild harvested,Bitter tonic; high export demand
+94,Ashwagandha,Ashwagandha,Cash Crop,Medicinal/Herbal,"Terai, Siwalik, Mid-Hills","Barkhe, Hiunde",Terai and lower hills,Adaptogen; high global demand; cultivation expanding
+95,Tulsi (Holy Basil),Tulsi,Food Crop,Medicinal/Herbal,"Terai, Mid-Hills",Barkhe,Widespread across Nepal,Medicinal and religious plant; home and commercial
+96,Aloe Vera,Ghyukumari,Cash Crop,Medicinal/Herbal,"Terai, Siwalik",Perennial,Terai districts; commercial cultivation expanding,High demand for cosmetics and pharmaceuticals
+97,Amla (Indian Gooseberry),Amala,Cash Crop,Medicinal/Herbal,"Terai, Siwalik, Mid-Hills",Perennial,Terai and lower hills,Vitamin C-rich; Ayurvedic and nutraceutical use
+98,Neem,Neem,Cash Crop,Medicinal/Herbal,"Terai, Siwalik",Perennial,Terai districts,"Pesticide, medicinal; every part used"
+99,Lemongrass,Kagati Ghas,Cash Crop,Medicinal/Herbal,"Terai, Siwalik, Mid-Hills",Perennial,"Chitwan, Nawalparasi, lower Mid-Hills",Essential oil production; growing commercial sector
+100,Stevia,Stevia,Cash Crop,Medicinal/Herbal,"Terai, Siwalik, Mid-Hills",Perennial,"Chitwan, Kavrepalanchok (emerging)",Natural sweetener; high global demand
+101,Yarrow,Bilaute Ghans,Cash Crop,Medicinal/Herbal,"Mid-Hills, High-Hills",Barkhe,High altitude meadows,Medicinal herb; anti-inflammatory
+102,Taxus (Himalayan Yew),Lothsalla,Cash Crop,Medicinal/Herbal,"High-Hills, Mountain",Perennial,"Dolpa, Humla, Bajhang, Darchula",Cancer drug Taxol source; strictly regulated
+103,Pipali (Long Pepper),Pipali,Cash Crop,Medicinal/Herbal,"Terai, Siwalik",Perennial,"Chitwan, Makwanpur, Udayapur",Ayurvedic medicine; high demand
+104,Turmeric (medicinal),Besar,Cash Crop,Medicinal/Herbal,"Siwalik, Mid-Hills",Barkhe,"Sindhuli, Udayapur, Ilam",Dual use: spice and medicinal
+105,Stevia,Stevia,Cash Crop,Medicinal/Herbal,"Terai, Mid-Hills",Perennial,"Chitwan, Kavrepalanchok",Natural zero-calorie sweetener
+106,Hemp (Industrial),Bhang,Cash Crop,Fiber,"Mid-Hills, High-Hills",Barkhe,"Humla, Jumla, Dolpa, Karnali districts (traditional)",Traditionally grown for fiber; legal industrial hemp emerging
+107,Bamboo,Baans,Cash Crop,Industrial,"Terai, Siwalik, Mid-Hills",Perennial,"Eastern Nepal, Chitwan, Terai, Mid-Hills","Fast-growing; timber, handicraft, food (shoots)"
